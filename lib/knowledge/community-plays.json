@@ -1,0 +1,112 @@
+[
+  {
+    "id": "dbt-analytics-engineer-identity",
+    "company": "dbt Labs",
+    "motion_type": "identity",
+    "stage_when_done": "growth",
+    "what_they_did": "Named the practice their users were already doing. They called it analytics engineering, gave the role a title, built the dbt Slack community around it, and created the Coalesce conference as a gathering place for that identity.",
+    "why_it_worked": "People adopt a tool faster when it comes with an identity they want to claim. Once someone calls themselves an analytics engineer, the tool is part of who they are, not just software they use, so they evangelise it for their own reasons.",
+    "precondition": "A real, emerging practice that people are already doing without a name. You are naming something that exists, not inventing a category from nothing.",
+    "anti_pattern": "Coining a category no practitioner actually feels, then talking about the category instead of the work. If the name does not describe something people recognise in themselves, it reads as marketing.",
+    "qualitative_result": "A large, self-identifying practitioner community that treats the tool as core to their profession and recruits others into it."
+  },
+  {
+    "id": "splink-record-linkage-standard",
+    "company": "Splink",
+    "motion_type": "identity",
+    "stage_when_done": "early",
+    "what_they_did": "Took a hard, niche problem, probabilistic record linkage, and became the open reference implementation for it. They published clear documentation and worked in the open with the analyst and public-sector community that needed it.",
+    "why_it_worked": "When a tool becomes the default way a specialist community solves a specific hard problem, adoption compounds through word of mouth among practitioners who have few good alternatives.",
+    "precondition": "A genuinely hard, underserved problem with a community of practitioners who will recognise a credible solution and share it.",
+    "anti_pattern": "Chasing a broad, crowded category instead of owning the narrow problem you are actually best at. Breadth dilutes the reason a specialist would pick you.",
+    "qualitative_result": "Recognition as a go-to open-source approach for its problem among the practitioners who care about it."
+  },
+  {
+    "id": "supabase-launch-week",
+    "company": "Supabase",
+    "motion_type": "ritual",
+    "stage_when_done": "growth",
+    "what_they_did": "Ran Launch Week, a recurring, time-boxed stretch where they ship and announce a run of features on a set cadence, with the community watching each day.",
+    "why_it_worked": "A predictable ritual gives the community a reason to keep paying attention and a moment to rally around. Anticipation does the marketing, and the cadence forces shipping discipline.",
+    "precondition": "Enough shipping velocity to fill the ritual honestly, and a community that already follows you closely enough to show up.",
+    "anti_pattern": "Manufacturing a launch moment with thin announcements. If the ritual is not backed by real shipping, the audience learns to ignore it.",
+    "qualitative_result": "A repeatable attention spike the community looks forward to, and a shipping rhythm the team sustains."
+  },
+  {
+    "id": "posthog-work-in-the-open",
+    "company": "PostHog",
+    "motion_type": "content",
+    "stage_when_done": "early",
+    "what_they_did": "Worked in the open. They published a detailed company handbook, an honest public roadmap, and candid engineering and go-to-market writing, so the audience could see how the company actually thinks.",
+    "why_it_worked": "Technical buyers trust transparency. Showing the real reasoning, including the messy parts, earns credibility that polished marketing cannot, and the writing becomes a durable top of funnel.",
+    "precondition": "A willingness to be genuinely open, and a team comfortable writing in a public voice rather than a press-release voice.",
+    "anti_pattern": "Publishing a handbook that is really a brochure. Selective openness reads as spin and undoes the trust the format is supposed to build.",
+    "qualitative_result": "A trusted, transparent reputation with builders, and a body of writing that keeps pulling in the right audience."
+  },
+  {
+    "id": "hasura-teach-the-problem",
+    "company": "Hasura",
+    "motion_type": "content",
+    "stage_when_done": "growth",
+    "what_they_did": "Taught the problem space, not just the product. They invested in learn-style tutorials and thorough documentation that helped developers understand the underlying problem and how to solve it.",
+    "why_it_worked": "Content that teaches the problem earns attention from people who are not yet ready to buy, and positions the tool as the natural answer once they are. Docs become a discovery and evaluation channel, not just support.",
+    "precondition": "A problem space developers are actively trying to learn, and the patience to teach it well before asking for adoption.",
+    "anti_pattern": "Docs that only describe features and assume the reader already knows why they are here. Teaching nothing means the content ranks and converts for nobody.",
+    "qualitative_result": "Documentation and tutorials that pull in and convert developers who arrived to learn, not to be sold to."
+  },
+  {
+    "id": "duckdb-approachable-simplicity",
+    "company": "DuckDB",
+    "motion_type": "content",
+    "stage_when_done": "early",
+    "what_they_did": "Made the tool radically approachable. Clear documentation, a simplicity-first ethos, and plain writing meant a developer could understand and try it in minutes without a sales conversation.",
+    "why_it_worked": "When the path from curious to running is short and self-serve, adoption spreads by developers sharing something that just works. Simplicity is itself the distribution.",
+    "precondition": "A product that genuinely is simple to start, so the approachable framing is true rather than a promise the onboarding breaks.",
+    "anti_pattern": "Marketing simplicity while the real first-run experience is full of setup friction. The gap between the pitch and the getting-started page kills trust fast.",
+    "qualitative_result": "Word-of-mouth adoption driven by an easy, self-serve first experience that developers recommend to each other."
+  },
+  {
+    "id": "airbyte-connector-contribution",
+    "company": "Airbyte",
+    "motion_type": "contribution_ramp",
+    "stage_when_done": "growth",
+    "what_they_did": "Lowered the bar to contribute. They shipped a connector development kit and marked clear good-first-issues so a developer could add or fix a connector without deep knowledge of the codebase.",
+    "why_it_worked": "Making the first contribution easy converts users into contributors, and each contributed connector both widens coverage and deepens that person's investment in the project.",
+    "precondition": "A modular surface where outside contributions are genuinely useful, plus maintainer capacity to review and merge them well.",
+    "anti_pattern": "Inviting contributions with no scaffolding, then leaving pull requests unreviewed. A cold, unresponsive contribution path pushes people away harder than no invitation.",
+    "qualitative_result": "A widening set of community-built connectors and a group of contributors invested in the project's growth."
+  },
+  {
+    "id": "calcom-open-contribution",
+    "company": "Cal.com",
+    "motion_type": "contribution_ramp",
+    "stage_when_done": "early",
+    "what_they_did": "Built in the open and made contributing welcoming. They kept the project open source, engaged pull requests warmly, and worked with design partners who shaped the product alongside the team.",
+    "why_it_worked": "A welcoming open-source posture turns interested users into contributors and advocates, and design partners give the product real-world shape while creating champions who are invested in its success.",
+    "precondition": "A team that will actually engage contributors and partners with care, since the welcome has to be real to work.",
+    "anti_pattern": "Opening the repo for optics while treating outside contributors as a nuisance. Performative openness is quickly obvious and does more harm than a closed project.",
+    "qualitative_result": "An active contributor base and a set of design partners who champion the product because they helped shape it."
+  },
+  {
+    "id": "grafana-community-dashboards",
+    "company": "Grafana",
+    "motion_type": "recognition",
+    "stage_when_done": "mature",
+    "what_they_did": "Spotlighted community work. They built a place where users publish and reuse dashboards and plugins, so members' contributions are visible and useful to everyone else.",
+    "why_it_worked": "Recognising and reusing members' work gives people a reason to contribute and to stay. Visible credit is a strong motivator, and shared artefacts make the whole ecosystem more valuable.",
+    "precondition": "Enough of a user base creating reusable artefacts to seed the library, and a surface that makes sharing and finding them easy.",
+    "anti_pattern": "Collecting community contributions without crediting or surfacing them. If members' work disappears into a pile, the incentive to contribute dies.",
+    "qualitative_result": "A living library of community-built assets and members who contribute partly for the visibility and reuse."
+  },
+  {
+    "id": "metabase-community-forum",
+    "company": "Metabase",
+    "motion_type": "recognition",
+    "stage_when_done": "growth",
+    "what_they_did": "Leaned on a community forum and surfaced community answers. They gave users a place to help each other and made the people who answered well visible.",
+    "why_it_worked": "When members can help each other and get recognised for it, support scales beyond the team and the strongest community members become advocates. Recognition turns helpers into regulars.",
+    "precondition": "A user base engaged enough to answer each other's questions, and a team that seeds and tends the forum until it is self-sustaining.",
+    "anti_pattern": "Standing up a forum and abandoning it. An unanswered, unattended community space signals neglect and pushes people to leave.",
+    "qualitative_result": "A community that answers much of its own support and surfaces recognised regulars who advocate for the tool."
+  }
+]

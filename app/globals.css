@@ -1,0 +1,910 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ─── Tailwind v4 theme tokens ─────────────────────────────────────────────── */
+@theme inline {
+  /* Fonts */
+  --font-sans:    var(--font-geist-sans);
+  --font-mono:    var(--font-geist-mono);
+  --font-heading: var(--font-geist-sans);
+
+  /* shadcn compat — map their vars to Tailwind utility names */
+  --color-background:         var(--background);
+  --color-foreground:         var(--foreground);
+  --color-card:               var(--card);
+  --color-card-foreground:    var(--card-foreground);
+  --color-popover:            var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary:            var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary:          var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted:              var(--muted);
+  --color-muted-foreground:   var(--muted-foreground);
+  --color-accent:             var(--accent);
+  --color-accent-foreground:  var(--accent-foreground);
+  --color-destructive:        var(--destructive);
+  --color-border:             var(--border);
+  --color-input:              var(--input);
+  --color-ring:               var(--ring);
+  --color-chart-1:            var(--chart-1);
+  --color-chart-2:            var(--chart-2);
+  --color-chart-3:            var(--chart-3);
+  --color-chart-4:            var(--chart-4);
+  --color-chart-5:            var(--chart-5);
+  --color-sidebar:                    var(--sidebar);
+  --color-sidebar-foreground:         var(--sidebar-foreground);
+  --color-sidebar-primary:            var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent:             var(--sidebar-accent);
+  --color-sidebar-accent-foreground:  var(--sidebar-accent-foreground);
+  --color-sidebar-border:             var(--sidebar-border);
+  --color-sidebar-ring:               var(--sidebar-ring);
+
+  /* ── DevSignal surface ladder ────────────────── */
+  --color-canvas:    var(--canvas);
+  --color-surface-1: var(--surface-1);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-surface-4: var(--surface-4);
+
+  /* ── DevSignal borders ───────────────────────── */
+  --color-border-subtle: var(--border-subtle);
+  --color-border-strong: var(--border-strong);
+
+  /* ── DevSignal ink ladder ────────────────────── */
+  --color-ink:             var(--ink);
+  --color-ink-muted:       var(--ink-muted);
+  --color-ink-subtle:      var(--ink-subtle);
+  --color-ink-placeholder: var(--ink-placeholder);
+
+  /* ── DevSignal accent ────────────────────────── */
+  --color-blue:       var(--blue);
+  --color-blue-hover: var(--blue-hover);
+  --color-blue-muted: var(--blue-muted);
+
+  /* ── DevSignal semantic ──────────────────────── */
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger:  var(--danger);
+
+  /* Radius scale */
+  --radius-sm:  calc(var(--radius) * 0.5);   /* 4px */
+  --radius-md:  calc(var(--radius) * 0.75);  /* 6px */
+  --radius-lg:  var(--radius);               /* 8px */
+  --radius-xl:  calc(var(--radius) * 1.5);   /* 12px */
+  --radius-2xl: calc(var(--radius) * 2);     /* 16px */
+
+  /* Custom animations */
+  --animate-shimmer:    shimmer 1500ms linear infinite;
+  --animate-card-enter: card-enter 200ms ease-out forwards;
+}
+
+/* ─── Design tokens — dark-only, set on :root ──────────────────────────────── */
+:root {
+  /* Surface ladder */
+  --canvas:    #0A0A0B;
+  --surface-1: #111113;
+  --surface-2: #17171A;
+  --surface-3: #1C1C1F;
+  --surface-4: #222226;
+
+  /* Borders */
+  --border-subtle: #1F1F23;
+  --border-strong: #3F3F46;
+
+  /* Ink (text) ladder */
+  --ink:             #FAFAFA;
+  --ink-muted:       #A1A1AA;
+  --ink-subtle:      #71717A;
+  --ink-placeholder: #52525B;
+
+  /* Accent — electric blue */
+  --blue:       #3B82F6;
+  --blue-hover: #2563EB;
+  --blue-muted: rgba(59, 130, 246, 0.10);
+  --blue-border: rgba(59, 130, 246, 0.22);
+
+  /* Semantic */
+  --success: #22C55E;
+  --warning: #F59E0B;
+  --danger:  #EF4444;
+
+  /* ── shadcn variables → our dark values ─────── */
+  --background:         #0A0A0B;   /* canvas   */
+  --foreground:         #FAFAFA;   /* ink      */
+  --card:               #111113;   /* surface-1 */
+  --card-foreground:    #FAFAFA;
+  --popover:            #1C1C1F;   /* surface-3 */
+  --popover-foreground: #FAFAFA;
+  --primary:            #3B82F6;   /* blue     */
+  --primary-foreground: #FAFAFA;
+  --secondary:          #17171A;   /* surface-2 */
+  --secondary-foreground: #A1A1AA;
+  --muted:              #17171A;
+  --muted-foreground:   #71717A;   /* ink-subtle */
+  --accent:             #17171A;
+  --accent-foreground:  #FAFAFA;
+  --destructive:        #EF4444;   /* danger   */
+  --border:             #27272B;
+  --input:              #17171A;
+  --ring:               #3B82F6;
+  --radius:             0.5rem;    /* 8px      */
+
+  --chart-1: #3B82F6;
+  --chart-2: #22C55E;
+  --chart-3: #71717A;
+  --chart-4: #3F3F46;
+  --chart-5: #F59E0B;
+
+  --sidebar:                    #111113;
+  --sidebar-foreground:         #FAFAFA;
+  --sidebar-primary:            #3B82F6;
+  --sidebar-primary-foreground: #FAFAFA;
+  --sidebar-accent:             #17171A;
+  --sidebar-accent-foreground:  #FAFAFA;
+  --sidebar-border:             #27272B;
+  --sidebar-ring:               #3B82F6;
+}
+
+/* DevSignal is dark-only in v1 — .dark mirrors :root exactly */
+.dark {
+  --background:         #0A0A0B;
+  --foreground:         #FAFAFA;
+  --card:               #111113;
+  --card-foreground:    #FAFAFA;
+  --popover:            #1C1C1F;
+  --popover-foreground: #FAFAFA;
+  --primary:            #3B82F6;
+  --primary-foreground: #FAFAFA;
+  --secondary:          #17171A;
+  --secondary-foreground: #A1A1AA;
+  --muted:              #17171A;
+  --muted-foreground:   #71717A;
+  --accent:             #17171A;
+  --accent-foreground:  #FAFAFA;
+  --destructive:        #EF4444;
+  --border:             #27272B;
+  --input:              #17171A;
+  --ring:               #3B82F6;
+}
+
+/* ─── App theme — the clean, light cockpit (.theme-app) ─────────────────────────
+   ClickUp-calm: a cool near-white canvas, white cards on soft hairlines, near-black
+   high-contrast ink for readability, and the single clay accent (no purple). Scoped
+   to the signed-in cockpit; marketing stays on .theme-light (warm clay). Full token
+   set so every var(--*) flips and nothing falls back to the dark :root. */
+.theme-app {
+  /* Surface ladder — cool light. A slightly greyer canvas so white cards lift off
+     it with real depth (ClickUp-style), not float on near-white. */
+  --canvas:    #EAEDF3;
+  --surface-1: #FFFFFF;
+  --surface-2: #F2F4F8;
+  --surface-3: #E7EAF0;
+  --surface-4: #DBE0E8;
+
+  /* Borders — cool grey hairlines that actually read as boundaries */
+  --border-subtle: #E6E9EF;
+  --border:        #D3D8E1;
+  --border-strong: #C2C8D2;
+
+  /* Ink ladder — near-black, strong contrast (readability first). ink-subtle raised
+     to AA (#6B7280 ~4.9:1) so meta/hints stop reading as washed-out grey. */
+  --ink:             #17171F;
+  --ink-muted:       #4E5461;
+  --ink-subtle:      #6B7280;
+  --ink-placeholder: #A2A9B4;
+
+  /* Accent — the single clay accent (var kept as --blue* so consumers flip) */
+  --blue:        #C2410C;
+  --blue-hover:  #9C330A;
+  --blue-muted:  #FBEADE;
+  --blue-border: #EFCDB4;
+
+  /* Secondary — muted grey for mono uppercase kickers + meta */
+  --kicker: #868C97;
+
+  /* Accent helpers (avatar gradient + button shadow) */
+  --accent-shadow: 0 1px 2px rgba(194, 65, 12, 0.22);
+  --accent-grad:   linear-gradient(135deg, #C2410C, #E08A5B);
+  --accent-glow:   rgba(194, 65, 12, 0.12);
+
+  /* Status — calm, used only to mean something */
+  --success: #16A34A;
+  --warning: #B45309;
+  --danger:  #DC2626;
+  --success-muted: #E7F4EC;
+  --warning-muted: #FBEFD9;
+  --danger-muted:  #FBE9E7;
+  --warning-line:  rgba(180, 83, 9, 0.26);
+  --danger-line:   rgba(220, 38, 38, 0.22);
+
+  /* "good"/live green — components reference these directly */
+  --good:      #16A34A;
+  --good-tint: rgba(22, 163, 74, 0.10);
+  --good-line: rgba(22, 163, 74, 0.28);
+
+  /* Elevation — soft light, one tasteful step of depth so cards feel dimensional
+     (the design system allows a single subtle shadow; borders still do the work). */
+  --shadow-card: 0 1px 2px rgba(16, 24, 40, 0.05), 0 5px 14px rgba(16, 24, 40, 0.07);
+  --shadow-pop:  0 12px 32px rgba(16, 24, 40, 0.16), 0 2px 6px rgba(16, 24, 40, 0.07);
+
+  /* shadcn mirror */
+  --background:           #EAEDF3;
+  --foreground:           #17171F;
+  --card:                 #FFFFFF;
+  --card-foreground:      #1A1A22;
+  --popover:              #FFFFFF;
+  --popover-foreground:   #1A1A22;
+  --primary:              #C2410C;
+  --primary-foreground:   #FFFFFF;
+  --secondary:            #F1F3F5;
+  --secondary-foreground: #565C68;
+  --muted:                #E9ECF0;
+  --muted-foreground:     #6B7280;
+  --accent:               #F1F3F5;
+  --accent-foreground:    #1A1A22;
+  --destructive:          #DC2626;
+  --input:                #E3E6EA;
+  --ring:                 #C2410C;
+
+  --chart-1: #C2410C;
+  --chart-2: #16A34A;
+  --chart-3: #868C97;
+  --chart-4: #D3D8DE;
+  --chart-5: #B45309;
+
+  --nav-bg: rgba(255, 255, 255, 0.85);
+
+  /* Data hues — a small palette for MEANINGFUL colour (per-section rail icons, viz,
+     badges). Chrome stays calm; colour lives in the data + the rail (founder-approved
+     step past the strict single-accent rule). */
+  --hue-clay:   #C2410C;
+  --hue-amber:  #C77D11;
+  --hue-green:  #16A34A;
+  --hue-teal:   #0E9384;
+  --hue-blue:   #2E77D0;
+  --hue-indigo: #5B5BD6;
+  --hue-violet: #8B5CF6;
+  --hue-red:    #E0533D;
+  --hue-slate:  #64748B;
+  --hue-rose:   #C43E86;
+
+  /* Type scale — shared sizes so sizing stops being ad-hoc inline px. */
+  --text-xs:   11px;
+  --text-sm:   12.5px;
+  --text-base: 14px;
+  --text-md:   15px;
+  --text-lg:   17px;
+  --text-xl:   20px;
+  --text-2xl:  26px;
+  --text-3xl:  32px;
+}
+
+/* Dark cockpit — `html.ds-dark` toggles it (set from localStorage before paint).
+   Scoped to .theme-app so it never touches the landing (:root / .theme-light). Every
+   token mirrors the light .theme-app set, so every component flips with zero per-element
+   edits. The clay accent is brightened so it reads on the dark surface. */
+html.ds-dark .theme-app {
+  --canvas:    #0F1217;
+  --surface-1: #171B22;
+  --surface-2: #1C212A;
+  --surface-3: #232935;
+  --surface-4: #2C3340;
+
+  --border-subtle: #232833;
+  --border:        #2E3542;
+  --border-strong: #3D4553;
+
+  --ink:             #E9ECF1;
+  --ink-muted:       #A3AAB6;
+  --ink-subtle:      #737B88;
+  --ink-placeholder: #565E6B;
+
+  --blue:        #DB5C24;
+  --blue-hover:  #EC6E33;
+  --blue-muted:  #2A1A11;
+  --blue-border: #4A3324;
+
+  --kicker: #737B88;
+
+  --accent-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+  --accent-grad:   linear-gradient(135deg, #DB5C24, #F0A078);
+  --accent-glow:   rgba(219, 92, 36, 0.20);
+
+  --success: #35C77E;
+  --warning: #E0A64B;
+  --danger:  #F16B6B;
+  --success-muted: #13251B;
+  --warning-muted: #2A2213;
+  --danger-muted:  #2C1818;
+  --warning-line:  rgba(224, 166, 75, 0.32);
+  --danger-line:   rgba(241, 107, 107, 0.34);
+
+  --good:      #35C77E;
+  --good-tint: rgba(53, 199, 126, 0.14);
+  --good-line: rgba(53, 199, 126, 0.32);
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.32), 0 6px 16px rgba(0, 0, 0, 0.40);
+  --shadow-pop:  0 12px 32px rgba(0, 0, 0, 0.55), 0 2px 6px rgba(0, 0, 0, 0.40);
+
+  --background:           #0F1217;
+  --foreground:           #E9ECF1;
+  --card:                 #171B22;
+  --card-foreground:      #E9ECF1;
+  --popover:              #171B22;
+  --popover-foreground:   #E9ECF1;
+  --primary:              #DB5C24;
+  --primary-foreground:   #FFFFFF;
+  --secondary:            #1C212A;
+  --secondary-foreground: #A3AAB6;
+  --muted:                #232935;
+  --muted-foreground:     #737B88;
+  --accent:               #1C212A;
+  --accent-foreground:    #E9ECF1;
+  --destructive:          #F16B6B;
+  --input:                #2C333F;
+  --ring:                 #DB5C24;
+
+  --chart-1: #DB5C24;
+  --chart-2: #35C77E;
+  --chart-3: #737B88;
+  --chart-4: #3D4553;
+  --chart-5: #E0A64B;
+
+  --nav-bg: rgba(18, 22, 28, 0.82);
+
+  /* Data hues brightened for the dark surface (the --text-* scale inherits from .theme-app). */
+  --hue-clay:   #E8722F;
+  --hue-amber:  #E0A64B;
+  --hue-green:  #35C77E;
+  --hue-teal:   #2BB6A3;
+  --hue-blue:   #5B9BE8;
+  --hue-indigo: #8B8BEC;
+  --hue-violet: #A98AF8;
+  --hue-red:    #F16B6B;
+  --hue-slate:  #94A2B4;
+  --hue-rose:   #E877B4;
+}
+
+/* ─── Light theme (Attio-calm) — scoped to product surfaces ─────────────────────
+   Applied via `.theme-light` on the report root. Marketing surfaces (landing)
+   stay on the dark :root tokens. Redefining the DevSignal + shadcn vars here
+   flips every descendant that reads them, so components need no per-element
+   theme branching — only hardcoded colors get fixed at their source. */
+.theme-light {
+  /* Surface ladder — white cards on a warm cream page (Claude Design v0.3 "clay") */
+  --canvas:    #EDE7DC;
+  --surface-1: #FFFFFF;
+  --surface-2: #FBF7F0;
+  --surface-3: #F3EDE2;
+  --surface-4: #EBE3D5;
+
+  /* Borders — warm hairlines */
+  --border-subtle: #ECE5D9;
+  --border:        #DFD7C8;
+  --border-strong: #D0C7B4;
+
+  /* Ink ladder — warm near-black, never pure #000 */
+  --ink:             #1E1A15;
+  --ink-muted:       #6B6457;
+  --ink-subtle:      #9C9484;
+  --ink-placeholder: #BBB3A2;
+
+  /* Accent — single burnt clay/amber, reserved for the why-now and the move.
+     Names kept as --blue* so every var(--blue) consumer transforms with no edit. */
+  --blue:        #C2410C;
+  --blue-hover:  #9C330A;
+  --blue-muted:  #FBEADE;
+  --blue-border: #EFCDB4;
+
+  /* Accent helpers (drive the hardcoded teal that could not transform before) */
+  --accent-shadow: 0 1px 2px rgba(194, 65, 12, 0.22);
+  --accent-grad:   linear-gradient(135deg, #C2410C, #E08A5B);
+  --accent-glow:   rgba(194, 65, 12, 0.12);
+
+  /* Status — one calm traffic language. Kept distinct from the warm accent:
+     success green, warning yellow-brown, danger red (a clay accent leans orange). */
+  --success: #157347;
+  --warning: #9A6B12;
+  --danger:  #B5302A;
+
+  /* Soft tinted backings for status chips */
+  --success-muted: #E7F2EC;
+  --warning-muted: #F4EBD3;
+  --danger-muted:  #F7E5E2;
+  --warning-line:  rgba(154, 107, 18, 0.28);
+  --danger-line:   rgba(181, 48, 42, 0.26);
+
+  /* Soft warm elevation */
+  --shadow-card: 0 1px 3px rgba(30, 24, 16, 0.06);
+  --shadow-pop:  0 4px 16px rgba(30, 24, 16, 0.11), 0 1px 3px rgba(30, 24, 16, 0.07);
+
+  /* shadcn vars → warm/clay values */
+  --background:           #EDE7DC;
+  --foreground:           #1E1A15;
+  --card:                 #FFFFFF;
+  --card-foreground:      #1E1A15;
+  --popover:              #FFFFFF;
+  --popover-foreground:   #1E1A15;
+  --primary:              #C2410C;
+  --primary-foreground:   #FFFFFF;
+  --secondary:            #FBF7F0;
+  --secondary-foreground: #6B6457;
+  --muted:                #F3EDE2;
+  --muted-foreground:     #9C9484;
+  --accent:               #F3EDE2;
+  --accent-foreground:    #1E1A15;
+  --destructive:          #B5302A;
+  --input:                #DFD7C8;
+  --ring:                 #C2410C;
+
+  --chart-1: #C2410C;
+  --chart-2: #157347;
+  --chart-3: #9C9484;
+  --chart-4: #D0C7B4;
+  --chart-5: #9A6B12;
+}
+
+/* Default (dark) elevation tokens so components can reference them everywhere */
+:root {
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-pop:  0 8px 28px rgba(0, 0, 0, 0.45);
+}
+
+/* Soft card surface (Claude Design v0.2): white surface, 1px warm hairline,
+   and a single very subtle shadow (0 1px 3px rgba). */
+.ds-soft-card {
+  background-color: var(--surface-1);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-card);
+}
+
+/* Shared easing — design system §4: ease-out, never bounce. */
+:root { --ease: cubic-bezier(0.16, 1, 0.3, 1); }
+
+/* The companion working: a streaming caret + a skeleton shimmer, NOT a bare spinner. */
+@keyframes ds-caret { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+.ds-caret {
+  display: inline-block; width: 2px; height: 1.05em; margin-left: 2px;
+  vertical-align: -0.15em; border-radius: 1px; background: var(--blue);
+  animation: ds-caret 1s steps(1, end) infinite;
+}
+
+/* Competitor signals two-column feed collapses to one column on narrow screens. */
+@media (max-width: 900px) {
+  .competitor-grid { grid-template-columns: 1fr !important; }
+}
+
+/* Playbook diagnose form + read panel collapses to one column on narrow screens
+   (the read panel was pushed off-viewport, exposing the page background). */
+@media (max-width: 820px) {
+  .pb-diagnose { grid-template-columns: 1fr !important; }
+}
+
+/* Community pulse: main + moves rail collapses to one column; stats reflow. */
+@media (max-width: 900px) {
+  .community-grid { grid-template-columns: 1fr !important; }
+}
+@media (max-width: 720px) {
+  .community-stats { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+}
+@media (max-width: 460px) {
+  .community-stats { grid-template-columns: 1fr !important; }
+}
+
+/* Account one-pager print: show only the .ds-brief document (hide the app + the
+   action bar). visibility (not display) so the brief's nesting depth is irrelevant. */
+@media print {
+  body.ds-printing-brief * { visibility: hidden !important; }
+  body.ds-printing-brief .ds-brief, body.ds-printing-brief .ds-brief * { visibility: visible !important; }
+  body.ds-printing-brief .ds-brief {
+    position: absolute !important; left: 0 !important; top: 0 !important; width: 100% !important;
+    max-width: none !important; border-radius: 0 !important; box-shadow: none !important;
+  }
+  body.ds-printing-brief .ds-brief .ds-no-print { display: none !important; }
+}
+.ds-skeleton {
+  background: linear-gradient(90deg, var(--surface-2) 25%, var(--surface-3) 40%, var(--surface-2) 60%);
+  background-size: 300% 100%;
+  animation: shimmer 1.5s ease-in-out infinite;
+  border-radius: 8px;
+}
+
+/* Card entrance (Claude Design v0.2) */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* ─── Keyframes ─────────────────────────────────────────────────────────────── */
+@keyframes shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+@keyframes card-enter {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes spin-slow {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes share-pop {
+  from { opacity: 0; transform: scale(0.96) translateY(-4px); }
+  to   { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes bar-grow {
+  from { transform: scaleX(0); }
+  to   { transform: scaleX(1); }
+}
+
+/* Live analysis canvas — worker/pass timeline */
+@keyframes ds-ping {
+  0%        { transform: scale(1);   opacity: 0.55; }
+  80%, 100% { transform: scale(2.4); opacity: 0; }
+}
+@keyframes ds-row-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes ds-check-in {
+  from { opacity: 0; transform: scale(0.5); }
+  to   { opacity: 1; transform: scale(1); }
+}
+@keyframes bar-grow-y {
+  from { transform: scaleY(0); }
+  to   { transform: scaleY(1); }
+}
+
+/* Viz utility classes — drive the shared components/signal/viz.tsx primitives.
+   Kept as classes (not inline animation) so one reduced-motion guard covers them. */
+.ds-bar-grow   { transform-origin: left;   animation: bar-grow 0.6s var(--ease) both; }
+.ds-bar-grow-y { transform-origin: bottom; animation: bar-grow-y 0.5s var(--ease) both; }
+.ds-check-in   { animation: ds-check-in 0.3s var(--ease) both; }
+.ds-row-in     { animation: ds-row-in 0.4s var(--ease) both; }
+.ds-spin       { animation: spin-slow 0.8s linear infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .ds-bar-grow, .ds-bar-grow-y, .ds-check-in, .ds-row-in { animation: none !important; transform: none !important; }
+}
+
+/* Cockpit responsive: below 768px the contextual sub-nav panel collapses so the slim
+   icon rail + main content fit a phone. (A full mobile drawer is a later follow-up.) */
+@media (max-width: 768px) {
+  .cockpit-context { display: none !important; }
+}
+
+/* Report workspace — main-panel cross-fade on module switch */
+@keyframes ws-fade {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Workspace rail row — hover hint (selected state set inline, wins over this) */
+.ws-row { transition: background-color 150ms ease-out; }
+.ws-row:hover { background-color: var(--surface-2); }
+
+/* Landing hero — slow, barely-perceptible drift of the gradient light field */
+@keyframes hero-glow-drift {
+  0%   { transform: translate3d(-2%, -1%, 0) scale(1); opacity: 0.9; }
+  50%  { transform: translate3d(2%, 1%, 0) scale(1.06); opacity: 1; }
+  100% { transform: translate3d(-2%, -1%, 0) scale(1); opacity: 0.9; }
+}
+
+/* ─── Base layer ────────────────────────────────────────────────────────────── */
+@layer base {
+  * {
+    @apply border-border;
+    box-sizing: border-box;
+  }
+  *:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 2px;
+  }
+
+  /* Subtle press feedback on every button + link styled as a button.
+     The !important transition wins over inline `transition` declarations so
+     the scale animates smoothly while preserving colour transitions. */
+  button:not(:disabled),
+  a[role="button"],
+  a.ds-press,
+  label[role="button"] {
+    transition:
+      transform 90ms ease-out,
+      background-color 120ms ease-out,
+      border-color 120ms ease-out,
+      color 120ms ease-out,
+      opacity 120ms ease-out !important;
+  }
+  button:not(:disabled):active,
+  a[role="button"]:active,
+  a.ds-press:active,
+  label[role="button"]:active {
+    transform: scale(0.96);
+  }
+
+  /* Hover utilities for server-rendered links (no JS handlers available). */
+  .ds-link-muted { transition: color 120ms ease-out; }
+  .ds-link-muted:hover { color: var(--ink) !important; }
+
+  .ds-cta-primary:hover { background-color: var(--blue-hover) !important; }
+
+  .ds-cta-secondary:hover {
+    border-color: var(--ink-subtle) !important;
+    color: var(--ink) !important;
+  }
+
+  body {
+    background-color: var(--canvas);
+    color: var(--ink);
+    font-family: var(--font-geist-sans), -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  /* Space Grotesk display face on headings + anything tagged .ds-display
+     (hero, company names). Size/weight stay per-element via inline styles. */
+  h1, h2, h3, .ds-display {
+    font-family: var(--font-display), var(--font-geist-sans), -apple-system, sans-serif;
+  }
+
+  /* Tabular numerics on all mono-font elements */
+  .font-mono, code, kbd, pre {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: var(--surface-1); }
+  ::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: var(--ink-subtle); }
+
+  /* Landing hero gradient light-field — Raycast energy, DevSignal blue.
+     Layered radial blooms (blue → indigo → cyan) on the dark canvas, softly
+     blurred and slowly drifting. Sits behind hero content, ignores input. */
+  .hero-glow {
+    position: absolute;
+    inset: -20% -10% auto -10%;
+    height: 720px;
+    pointer-events: none;
+    z-index: 0;
+    background:
+      radial-gradient(40% 55% at 28% 18%, rgba(59, 130, 246, 0.55), transparent 70%),
+      radial-gradient(38% 50% at 72% 8%,  rgba(99, 102, 241, 0.45), transparent 72%),
+      radial-gradient(45% 60% at 58% 40%, rgba(34, 211, 238, 0.22), transparent 70%),
+      radial-gradient(30% 45% at 12% 50%, rgba(37, 99, 235, 0.30), transparent 75%);
+    filter: blur(60px) saturate(130%);
+    animation: hero-glow-drift 18s ease-in-out infinite;
+    will-change: transform, opacity;
+  }
+  /* Soft mask fades the glow into the canvas at the edges so it reads as a lit
+     field rather than a hard-edged blob. */
+  .hero-glow::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(70% 90% at 50% 30%, transparent 40%, var(--canvas) 100%);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hero-glow { animation: none; }
+  }
+
+  /* Reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* ─── Responsive utilities ──────────────────────────────────────────────────── */
+/* These exist because inline styles can't express media queries. Applied via
+   className on the few fixed grids in the report + landing pages. */
+
+/* Landing capability bento: 3 cols with one wide featured tile, collapses gracefully */
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  align-items: stretch;
+}
+.bento-span2 { grid-column: span 2; }
+@media (max-width: 900px) {
+  .bento-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bento-span2 { grid-column: span 2; }
+}
+@media (max-width: 600px) {
+  .bento-grid { grid-template-columns: 1fr; }
+  .bento-span2 { grid-column: span 1; }
+}
+
+/* 5-up module score strip: stays 5 columns, scrolls horizontally on phones */
+.ds-module-strip {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+@media (max-width: 560px) {
+  .ds-module-strip {
+    grid-auto-flow: column;
+    grid-template-columns: none;
+    grid-auto-columns: 38%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+  }
+  .ds-module-strip > * { scroll-snap-align: start; }
+}
+
+/* Two-column block (strengths / gaps) collapses to one column on phones */
+.ds-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+@media (max-width: 640px) {
+  .ds-two-col { grid-template-columns: 1fr; }
+}
+
+/* The read — two EQUAL columns that size to their own content and never stretch
+   to match their row partner. minmax(0,1fr) (not 1fr) forces equal tracks even
+   when a card has wide/overflowing content (the stargazer chip row), so the
+   other column can't get squished. align-items:start kills the stretch that
+   turns short cards into empty boxes. */
+.read-card-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+@media (max-width: 768px) {
+  .read-card-grid { grid-template-columns: 1fr; }
+}
+
+/* Hide on small screens (e.g. nav share bar — bottom share remains) */
+@media (max-width: 640px) {
+  .ds-hide-mobile { display: none !important; }
+}
+
+/* Platform-row meta column reveals on wider screens */
+@media (min-width: 768px) {
+  .ds-show-md { display: block !important; }
+}
+
+/* Landing "how it works" 3-col — collapses to 1 on mobile */
+.lp-how-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+}
+@media (max-width: 640px) {
+  .lp-how-grid { grid-template-columns: 1fr; gap: 24px; }
+}
+
+/* Landing nav links — hidden on mobile, flex row on desktop */
+.lp-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+@media (max-width: 600px) {
+  .lp-nav-links-secondary { display: none !important; }
+}
+
+/* Landing proof strip — 4-col on desktop, 2×2 on mobile */
+.lp-proof-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  background-color: var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  margin: 48px 0 0;
+}
+@media (max-width: 680px) {
+  .lp-proof-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Landing sections: hero flex wraps hero-text + artifact side by side, stacks on mobile */
+.lp-hero-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 48px 64px;
+  padding: 56px 0 64px;
+}
+/* Text column: stays readable, doesn't stretch too wide */
+.lp-hero-text { flex: 1 1 480px; min-width: 0; max-width: 680px; }
+/* Artifact: grows to fill remaining space, larger on wide viewports, can bleed right */
+.lp-hero-artifact {
+  flex: 1 1 520px; min-width: 0;
+  display: flex; justify-content: flex-end; align-items: center;
+}
+@media (max-width: 860px) {
+  .lp-hero-inner { gap: 36px; padding: 40px 0 52px; }
+  .lp-hero-artifact { flex: 1 1 100%; justify-content: center; }
+}
+
+/* Layered hero artifact — perspective wrapper gives the card stack real depth */
+.lp-art-stack {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+  perspective: 1600px;
+}
+@media (max-width: 860px) {
+  .lp-art-stack { max-width: 480px; }
+}
+
+/* Subtle dot-grid for alternating light sections — fills the edges visually */
+.lp-dot-bg {
+  background-image: radial-gradient(circle, #c8d4e0 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-position: 0 0;
+}
+
+/* Faint engineering grid for dark sections — masked so it fades at the edges,
+   turning the empty side-margins into intentional atmosphere */
+.lp-grid-bg {
+  background-image:
+    linear-gradient(to right,  rgba(255,255,255,0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255,255,255,0.045) 1px, transparent 1px);
+  background-size: 60px 60px;
+  -webkit-mask-image: radial-gradient(ellipse 75% 75% at 70% 38%, #000 0%, transparent 72%);
+  mask-image: radial-gradient(ellipse 75% 75% at 70% 38%, #000 0%, transparent 72%);
+}
+
+/* Collapsible .mcp.json in the For-agents section (native <details>, no JS) */
+.lp-details summary { cursor: pointer; list-style: none; }
+.lp-details summary::-webkit-details-marker { display: none; }
+.lp-details summary::marker { content: ""; }
+.lp-details .lp-caret { transition: transform .2s var(--ease); }
+.lp-details[open] .lp-caret { transform: rotate(180deg); }
+
+/* Gentle float for the hero artifact — adds life, disabled under reduced motion */
+@keyframes lp-float {
+  0%, 100% { transform: translateY(0) rotateX(0); }
+  50%      { transform: translateY(-9px); }
+}
+.lp-float { animation: lp-float 7s ease-in-out infinite; will-change: transform; }
+@media (prefers-reduced-motion: reduce) {
+  .lp-float { animation: none; }
+}
+
+/* Hero flow diagram — the 560x420 canvas is scaled to fit its column inline
+   (containerType + 100cqw in HeroSignal) so chips shrink without clipping.
+   Data dots travel along the connector paths: */
+@keyframes lp-flow-dash { to { stroke-dashoffset: -240; } }
+.lp-flow-line {
+  stroke-dasharray: 2 9;
+  stroke-linecap: round;
+  animation: lp-flow-dash 5s linear infinite;
+}
+@keyframes lp-flow-pulse {
+  0%, 100% { opacity: 0.55; }
+  50%      { opacity: 1; }
+}
+.lp-flow-node { animation: lp-flow-pulse 3.4s ease-in-out infinite; }
+.lp-flow-chip-in  { animation: rise .5s var(--ease) both; }
+@media (prefers-reduced-motion: reduce) {
+  .lp-flow-line { animation: none; }
+  .lp-flow-node { animation: none; }
+  .lp-flow-chip-in { animation: none; }
+}
+
+/* Next.js 16 DevTools portal — suppress the persistent "disabled-indicator" badge
+   that Next.js renders as a bottom-centre <nextjs-portal> shadow host even when
+   devIndicators is false. It's a dev-only custom element (never present in
+   production builds), and its presence was confirmed by grepping the entire app:
+   there is no app code that creates a fixed bottom-centre element. */
+nextjs-portal {
+  display: none !important;
+}

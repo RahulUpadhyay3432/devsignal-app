@@ -1,0 +1,13 @@
+{
+  "name": "agent-reach-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone worker that runs agent-reach (Twitter/Reddit/LinkedIn) and feeds DevSignal over the ingest bridge. Not part of the Next app.",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node index.js",
+    "dry-run": "node index.js --dry-run",
+    "mock": "node index.js --mock"
+  }
+}

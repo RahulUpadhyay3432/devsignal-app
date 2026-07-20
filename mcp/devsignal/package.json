@@ -1,0 +1,16 @@
+{
+  "name": "@devsignal/mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "DevSignal MCP server — verifiable buyer intelligence your agent can trust. Fit-graded, cited, dated. The tool your agent calls to be right about who is a real buyer.",
+  "bin": { "devsignal-mcp": "index.js" },
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node index.js",
+    "smoke": "node smoke.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}

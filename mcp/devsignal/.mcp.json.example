@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "devsignal": {
+      "command": "node",
+      "args": ["/absolute/path/to/mcp/devsignal/index.js"],
+      "env": {
+        "DEVSIGNAL_URL": "https://your-devsignal.vercel.app",
+        "MCP_API_KEY": "set-this-to-your-MCP_API_KEY"
+      }
+    }
+  }
+}

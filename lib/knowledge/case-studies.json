@@ -1,0 +1,2709 @@
+[
+  {
+    "id": "supabase-launch-week",
+    "company": "Supabase",
+    "space": "Open-source backend / database (Firebase alternative)",
+    "motion": "oss-conversion",
+    "challenge": "awareness",
+    "summary": "Open-source Firebase alternative for developers.",
+    "play": "Replaced single feature launches with a recurring 'Launch Week': ship one major feature every day for a week, concentrating attention on Hacker News and Twitter so developers see momentum and spread it themselves. Anchored on one sharp position, 'The open-source Firebase alternative'.",
+    "outcome": "Grew from 8 to 800 databases in 3 days after taking the positioning, and 1M to 4.5M+ developers in under a year; Launch Week is now copied across dev tools.",
+    "sourceUrl": "https://supabase.com/blog/supabase-how-we-launch",
+    "tags": [
+      "awareness",
+      "community",
+      "launch",
+      "developer tools",
+      "open source",
+      "database",
+      "hacker news",
+      "positioning",
+      "category"
+    ],
+    "stage": "seed",
+    "metrics": {
+      "northStar": "developer signups + databases created",
+      "before": "8 databases",
+      "after": "800 databases in 3 days; 1M to 4.5M+ developers in under a year",
+      "benchmark": "seed OSS dev tool: a launch that concentrates attention beats scattered feature posts",
+      "others": [
+        "Launch Week now copied across dev tools"
+      ]
+    },
+    "timeline": {
+      "campaignStarted": "2020",
+      "duration": "3-day spike; ~1 year to 4.5M devs"
+    }
+  },
+  {
+    "id": "dbt-community-category",
+    "company": "dbt Labs",
+    "space": "Analytics engineering / data transformation",
+    "motion": "oss-conversion",
+    "challenge": "community",
+    "summary": "Open-source data transformation tool that created the analytics-engineering category.",
+    "play": "Built an open-source flywheel and a 100,000+ member Slack community, named and owned a new category ('analytics engineering'), ran an annual Coalesce conference and a 'State of Analytics Engineering' report that turns practitioner sentiment into citable data.",
+    "outcome": "The community generates roughly 80% of inbound leads; Coalesce draws 7,000+; reached a $4.2B valuation with customers like JetBlue and HubSpot.",
+    "sourceUrl": "https://newsletter.community.inc/p/community-growth-at-dbt-labs",
+    "tags": [
+      "community",
+      "awareness",
+      "category creation",
+      "data",
+      "analytics",
+      "open source",
+      "conference",
+      "content",
+      "report"
+    ],
+    "stage": "growth (Series C+)",
+    "metrics": {
+      "northStar": "share of inbound from the community",
+      "after": "~80% of inbound leads",
+      "benchmark": "community-led: when your community drives the majority of inbound it is a durable moat",
+      "others": [
+        "Coalesce 7,000+ attendees",
+        "$4.2B valuation",
+        "customers JetBlue, HubSpot"
+      ]
+    },
+    "timeline": {
+      "gtmStarted": "2016 (open-source dbt)",
+      "duration": "multi-year flywheel"
+    }
+  },
+  {
+    "id": "notion-template-gallery",
+    "company": "Notion",
+    "space": "Productivity / workspace software",
+    "motion": "community",
+    "challenge": "community",
+    "summary": "All-in-one workspace that scaled on community templates.",
+    "play": "Let users build and publish templates in a public gallery instead of building every use case in-house; each shared template became a viral acquisition page. Formalised superfans via an unpaid Ambassadors programme (early access, recognition, belonging).",
+    "outcome": "Crossed 20M+ users with roughly 95% organic traffic, almost no paid advertising, between 2020 and 2022.",
+    "sourceUrl": "https://review.firstround.com/how-notion-does-marketing-a-deep-dive-into-its-community-influencers-growth-playbooks/",
+    "tags": [
+      "community",
+      "awareness",
+      "templates",
+      "viral",
+      "word of mouth",
+      "ambassadors",
+      "productivity",
+      "organic"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "organic user growth",
+      "after": "20M+ users, ~95% organic traffic",
+      "benchmark": "prosumer PLG: user-built templates turn every use case into an acquisition page",
+      "others": [
+        "almost no paid ads 2020-2022"
+      ]
+    },
+    "timeline": {
+      "campaignStarted": "2020",
+      "duration": "~2 years to 20M+"
+    }
+  },
+  {
+    "id": "zapier-programmatic-seo",
+    "company": "Zapier",
+    "space": "No-code automation / integrations",
+    "motion": "content",
+    "challenge": "search",
+    "summary": "Automation platform connecting thousands of apps.",
+    "play": "Generated tiered programmatic SEO pages from its integration data: per-app pages, app-to-app pairs, and workflow/use-case pages, so every new integration spawned dozens of search-optimised landing pages. Paired with 'best of' and how-to blog content answering existing queries.",
+    "outcome": "Over 50,000 integration pages driving millions of monthly organic visits (organic is ~half of all traffic); blog adds 67% of organic traffic.",
+    "sourceUrl": "https://zapier.com/blog/programmatic-seo/",
+    "tags": [
+      "search",
+      "seo",
+      "programmatic",
+      "integrations",
+      "content",
+      "landing pages",
+      "comparison",
+      "organic",
+      "discoverability"
+    ],
+    "stage": "growth (bootstrapped-profitable)",
+    "metrics": {
+      "northStar": "organic traffic from integration pages",
+      "after": "50,000+ pages, millions of monthly organic visits (~half of traffic)",
+      "benchmark": "content/search: programmatic pages at the {app}+{app} intent moment scale non-linearly",
+      "others": [
+        "blog adds 67% of organic traffic"
+      ]
+    },
+    "timeline": {
+      "duration": "multi-year compounding"
+    }
+  },
+  {
+    "id": "ahrefs-content-led",
+    "company": "Ahrefs",
+    "space": "SEO / marketing intelligence software",
+    "motion": "content",
+    "challenge": "search",
+    "summary": "Bootstrapped SEO toolset grown purely on content.",
+    "play": "Refused paid ads, retargeting and A/B tests; built authority through high-quality blog tutorials and a YouTube channel where every piece solves a specific SEO problem and shows the tool doing it. Continuously refreshed ~40% of posts to hold rankings.",
+    "outcome": "Passed $100M ARR, valued over $1B, and did not hire a sales team until $100M ARR.",
+    "sourceUrl": "https://growthmodels.co/ahrefs-marketing/",
+    "tags": [
+      "search",
+      "awareness",
+      "content",
+      "seo",
+      "youtube",
+      "education",
+      "no ads",
+      "organic",
+      "bootstrapped"
+    ],
+    "stage": "bootstrapped growth",
+    "metrics": {
+      "northStar": "ARR without a sales team",
+      "after": "$100M+ ARR, valued $1B+",
+      "benchmark": "content-led: teaching buyers with your own tool can reach nine figures with zero sales",
+      "others": [
+        "no sales team until $100M ARR"
+      ]
+    },
+    "timeline": {
+      "duration": "years of consistent content"
+    }
+  },
+  {
+    "id": "stripe-docs-led",
+    "company": "Stripe",
+    "space": "Developer payments / API infrastructure",
+    "motion": "content",
+    "challenge": "activation",
+    "summary": "Developer-first payments API.",
+    "play": "Invented 'developer-led growth': made the documentation itself the acquisition and activation channel, with instant onboarding (no merchant application), transparent pricing, and relentless reduction of time-to-first-transaction. Docs became the industry benchmark and a word-of-mouth engine.",
+    "outcome": "Documentation-led acquisition drove a large share of developer signups on the way to a ~$95B company.",
+    "sourceUrl": "https://www.howtheygrow.co/p/how-stripe-grows",
+    "tags": [
+      "activation",
+      "awareness",
+      "developer experience",
+      "documentation",
+      "onboarding",
+      "api",
+      "payments",
+      "time to value",
+      "content"
+    ],
+    "stage": "all stages (docs from day one)",
+    "metrics": {
+      "northStar": "developer activation via docs",
+      "after": "docs-led acquisition drove a large share of signups",
+      "benchmark": "developer infra: docs ARE the product surface; time-to-first-successful-call is the activation metric",
+      "others": [
+        "grew into a ~$65-95B company"
+      ]
+    },
+    "timeline": {
+      "gtmStarted": "2011",
+      "duration": "ongoing"
+    }
+  },
+  {
+    "id": "posthog-open-core-plg",
+    "company": "PostHog",
+    "space": "Product analytics / developer platform",
+    "motion": "oss-conversion",
+    "challenge": "activation",
+    "summary": "Open-source, all-in-one product analytics for engineers.",
+    "play": "Rejected outbound sales for a self-serve PLG funnel with a generous free tier and a small sales-assist team; used radical transparency (public handbook, pricing, failed experiments) to reduce vendor-lock anxiety, and treated users as co-creators by shipping from GitHub issues. Tight ICP: product engineers at Series B to IPO startups.",
+    "outcome": "Grew from $0 to $9.5M ARR in four years at 138% YoY, capturing 54% of a recent YC batch; 29K+ GitHub stars.",
+    "sourceUrl": "https://www.howtheygrow.co/p/how-posthog-grows-the-power-of-being",
+    "tags": [
+      "activation",
+      "awareness",
+      "plg",
+      "open source",
+      "self-serve",
+      "free tier",
+      "transparency",
+      "product analytics",
+      "icp",
+      "developer"
+    ],
+    "stage": "seed to Series B",
+    "metrics": {
+      "northStar": "ARR (open-core self-serve)",
+      "before": "$0",
+      "after": "$9.5M ARR in 4 years at 138% YoY",
+      "benchmark": "open-core dev tool: land bottom-up on the free product, monetize the team features",
+      "others": [
+        "54% of a recent YC batch used it",
+        "29K+ GitHub stars"
+      ]
+    },
+    "timeline": {
+      "gtmStarted": "2020",
+      "duration": "4 years to $9.5M ARR"
+    }
+  },
+  {
+    "id": "linear-opinionated-waitlist",
+    "company": "Linear",
+    "space": "Issue tracking / project management for software teams",
+    "motion": "PLG",
+    "challenge": "awareness",
+    "summary": "Fast, opinionated issue tracker for serious product teams.",
+    "play": "Led with a deliberately opinionated position ('a better way to build products') and a tight sub-head that pre-filtered the audience to serious product teams, not everyone; built a closed-beta waitlist amplified by the founders' Twitter following and shipped integrations with the tools their target already used.",
+    "outcome": "Lined up ~10,000 people on the waitlist for the closed beta and rode founder/community credibility to a Sequoia seed and a ~$400M valuation.",
+    "sourceUrl": "https://www.sequoiacap.com/article/linear-spotlight/",
+    "tags": [
+      "awareness",
+      "prioritization",
+      "positioning",
+      "waitlist",
+      "opinionated",
+      "icp",
+      "design",
+      "plg",
+      "founder-led",
+      "twitter"
+    ],
+    "stage": "seed (pre-launch)",
+    "metrics": {
+      "northStar": "waitlist / beta demand",
+      "after": "~10,000 waitlist for the closed beta",
+      "benchmark": "seed: a sharp opinionated wedge + founder credibility builds demand before a public product",
+      "others": [
+        "Sequoia seed",
+        "~$400M valuation later"
+      ]
+    },
+    "timeline": {
+      "campaignStarted": "2019",
+      "duration": "closed-beta phase"
+    }
+  },
+  {
+    "id": "vercel-oss-to-enterprise",
+    "company": "Vercel",
+    "space": "Frontend cloud / deployment (Next.js)",
+    "motion": "PLG",
+    "challenge": "intent",
+    "summary": "Deployment platform built on the open-source Next.js framework.",
+    "play": "Kept Next.js fully free and open-source to drive adoption, then ran an intent-based sales motion: identified which open-source users and verticals showed the clearest commercial value, and reached out with help (technical AEs + solutions engineers shipping starter kits) rather than a hard sell, exactly when usage signalled readiness.",
+    "outcome": "Converted open-source adoption into a product-led enterprise motion powering $200M+ in growth.",
+    "sourceUrl": "https://www.decibel.vc/articles/from-open-source-to-enterprise-how-vercel-built-a-product-led-motion-on-top-of-nextjs",
+    "tags": [
+      "intent",
+      "prioritization",
+      "plg",
+      "sales-assist",
+      "open source",
+      "developer tools",
+      "usage signals",
+      "enterprise",
+      "starter kits"
+    ],
+    "stage": "Series A to D",
+    "metrics": {
+      "northStar": "OSS adoption converted to enterprise",
+      "after": "$200M+ growth powered by the motion",
+      "benchmark": "OSS to enterprise: the framework's free adoption is the top of the enterprise funnel",
+      "others": [
+        "Next.js is the wedge"
+      ]
+    },
+    "timeline": {
+      "duration": "multi-year"
+    }
+  },
+  {
+    "id": "datadog-land-expand",
+    "company": "Datadog",
+    "space": "Observability / monitoring",
+    "motion": "sales-led",
+    "challenge": "intent",
+    "summary": "Multi-product observability platform.",
+    "play": "Ran a 'land and expand' motion on usage-based pricing: land with 1-2 products, then automatically route leads to the right sales segment based on actual product usage and predicted spend, turning the product itself into the highest-intent lead source and expanding accounts across 20+ products.",
+    "outcome": "Held a dollar-based net retention above 130% for years; highest-tier (8+ product) customers grew 33% YoY.",
+    "sourceUrl": "https://www.aakashg.com/datadog/",
+    "tags": [
+      "intent",
+      "prioritization",
+      "sales-led",
+      "land and expand",
+      "usage-based",
+      "expansion",
+      "net retention",
+      "lead routing",
+      "pricing"
+    ],
+    "stage": "growth / public",
+    "metrics": {
+      "northStar": "net dollar retention",
+      "after": "NDR >130% for years",
+      "benchmark": "Series B+: NRR above 120% is strong; multi-product land-and-expand compounds",
+      "others": [
+        "8+ product customers grew 33% YoY"
+      ]
+    },
+    "timeline": {
+      "duration": "sustained over years"
+    }
+  },
+  {
+    "id": "superhuman-pmf-onboarding",
+    "company": "Superhuman",
+    "space": "Premium email client",
+    "motion": "PLG",
+    "challenge": "activation",
+    "summary": "The fastest email experience, sold at a premium.",
+    "play": "Quantified product-market fit with a four-question survey ('how would you feel if you could no longer use this'), segmented to the highest-expectation users, and doubled down on what they loved while removing objections; activated new users with a human-led, white-glove onboarding instead of dropping them into the app.",
+    "outcome": "Raised PMF score from 22% to 58% in a year; over 65% of new customers fully switched their email after human onboarding, more than double the no-onboarding rate.",
+    "sourceUrl": "https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/",
+    "tags": [
+      "activation",
+      "intent",
+      "onboarding",
+      "product-market fit",
+      "survey",
+      "segmentation",
+      "retention",
+      "white glove",
+      "high-expectation users"
+    ],
+    "stage": "seed to Series A",
+    "metrics": {
+      "northStar": "PMF score (% 'very disappointed')",
+      "before": "22%",
+      "after": "58% in a year",
+      "benchmark": "seed: >40% 'very disappointed' is the PMF bar; fix the segment that already loves you",
+      "others": [
+        "65%+ fully switched email after onboarding, 2x the no-onboarding rate"
+      ]
+    },
+    "timeline": {
+      "duration": "~1 year"
+    }
+  },
+  {
+    "id": "calcom-open-source-displacement",
+    "company": "Cal.com",
+    "space": "Scheduling infrastructure (Calendly alternative)",
+    "motion": "community",
+    "challenge": "competitive",
+    "summary": "Open-source, self-hostable scheduling against an incumbent (Calendly).",
+    "play": "Attacked an incumbent by validating real, searchable demand first: the founder googled 'Calendly open source' and found forums, Reddit threads and others searching the same thing, then positioned squarely on what the incumbent could not offer, open source, self-hosting, data control, and infrastructure for advanced use cases (marketplaces, telehealth) where per-seat pricing breaks.",
+    "outcome": "Became the dominant open-source scheduler with 39,000+ GitHub stars and customers like Klarna and Deel; raised $7.4M led by OSS Capital.",
+    "sourceUrl": "https://cal.com/blog/open-source",
+    "tags": [
+      "competitive",
+      "awareness",
+      "open source",
+      "displacement",
+      "incumbent",
+      "positioning",
+      "self-host",
+      "scheduling",
+      "search demand",
+      "reddit"
+    ],
+    "stage": "seed",
+    "metrics": {
+      "northStar": "GitHub stars / OSS adoption vs the incumbent",
+      "after": "39,000+ stars",
+      "benchmark": "competitive OSS: open-source what the incumbent charges for; self-host + transparency is the wedge",
+      "others": [
+        "customers Klarna, Deel",
+        "$7.4M led by OSS Capital"
+      ]
+    },
+    "timeline": {
+      "gtmStarted": "2021",
+      "duration": "~2 years to displace"
+    }
+  },
+  {
+    "id": "slack-pql-2000-messages",
+    "company": "Slack",
+    "space": "Team messaging / collaboration",
+    "motion": "PLG",
+    "challenge": "prioritization",
+    "summary": "Workplace messaging that defined the PLG activation metric.",
+    "play": "Found the usage threshold that predicts retention: teams that exchanged 2,000 messages had really tried Slack. Built the whole funnel around reaching it, then used it as the product-qualified-lead signal: when a team crossed 2,000 messages, route it to sales (enterprise vs SMB) instead of chasing marketing leads.",
+    "outcome": "93% of teams that passed 2,000 messages were still using Slack; prioritising PQLs over MQLs helped build a $27B company.",
+    "sourceUrl": "https://www.growth-letter.com/p/inside-slacks-4-billion-growth-system",
+    "tags": [
+      "prioritization",
+      "activation",
+      "plg",
+      "product qualified lead",
+      "pql",
+      "aha moment",
+      "usage signal",
+      "retention",
+      "sales routing"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "activation threshold that predicts retention",
+      "after": "93% of teams past 2,000 messages retained",
+      "benchmark": "PLG: find the single usage threshold that predicts retention and drive every team to it",
+      "others": [
+        "became a $27B company"
+      ]
+    },
+    "timeline": {
+      "duration": "ongoing"
+    }
+  },
+  {
+    "id": "gong-revenue-intelligence-category",
+    "company": "Gong",
+    "space": "Revenue intelligence / sales software",
+    "motion": "content",
+    "challenge": "awareness",
+    "summary": "Conversation analytics that created the 'revenue intelligence' category.",
+    "play": "Created and owned a new category: put 'revenue intelligence' in huge font with Gong small underneath, then evangelised it relentlessly through original sales-data research (Gong Labs), a podcast, a book, and constant executive thought leadership on LinkedIn so they became the data-informed authority.",
+    "outcome": "Built and led the revenue-intelligence category from 2019 and grew into a multi-billion-dollar company; the data-study content became its signature engine.",
+    "sourceUrl": "https://www.gong.io/blog/what-is-revenue-intelligence",
+    "tags": [
+      "awareness",
+      "category creation",
+      "content",
+      "thought leadership",
+      "original research",
+      "sales",
+      "positioning",
+      "data study",
+      "linkedin"
+    ],
+    "stage": "growth (Series C+)",
+    "metrics": {
+      "northStar": "category ownership + inbound",
+      "after": "led revenue-intelligence category, multi-billion valuation",
+      "benchmark": "category creation: name the category and own the data-study content that defines it",
+      "others": [
+        "data-study content is the signature engine"
+      ]
+    },
+    "timeline": {
+      "gtmStarted": "2019",
+      "duration": "multi-year"
+    }
+  },
+  {
+    "id": "ramp-spend-less-wedge",
+    "company": "Ramp",
+    "space": "Corporate cards / spend management (fintech)",
+    "motion": "sales-led",
+    "challenge": "competitive",
+    "summary": "Spend-management fintech that grew by telling customers to spend less.",
+    "play": "Inverted the corporate-card playbook: instead of maximising customer spend like incumbents, Ramp's whole positioning was helping customers save money and run more efficiently, which differentiated it sharply in a crowded market and drove heavy word-of-mouth and referrals.",
+    "outcome": "Reached a ~$13B valuation in about six years and grew TPV ~170% YoY, largely via referrals that reduced marketing spend.",
+    "sourceUrl": "https://www.thoughtlytics.com/newsletter/ramp-engineered-growth",
+    "tags": [
+      "competitive",
+      "positioning",
+      "fintech",
+      "differentiation",
+      "referrals",
+      "word of mouth",
+      "spend management",
+      "efficiency",
+      "wedge"
+    ],
+    "stage": "growth (fast-scaling fintech)",
+    "metrics": {
+      "northStar": "valuation + TPV growth via referral",
+      "after": "~$13B valuation in ~6 years, TPV ~170% YoY",
+      "benchmark": "competitive fintech: an anti-incumbent wedge (spend LESS vs rewards-maximizing rivals) + a referral loop lowers CAC"
+    },
+    "timeline": {
+      "duration": "~6 years"
+    }
+  },
+  {
+    "id": "snowflake-consumption-pricing",
+    "company": "Snowflake",
+    "space": "Cloud data warehouse / data cloud",
+    "motion": "sales-led",
+    "challenge": "intent",
+    "summary": "Cloud data platform built on consumption-based pricing.",
+    "play": "Decoupled storage from compute so customers pay only for what they use, with no big up-front commitment. That let teams start with a single workload risk-free and expand as usage grew, turning real consumption into the expansion signal sales acts on.",
+    "outcome": "The pay-for-what-you-use model let customers try one workload then expand, fuelling the data-cloud category and land-and-expand growth.",
+    "sourceUrl": "https://www.snowflake.com/en/blog/how-usage-based-pricing-delivers-a-budget-friendly-cloud-data-warehouse/",
+    "tags": [
+      "intent",
+      "pricing",
+      "consumption-based",
+      "usage-based",
+      "land and expand",
+      "data",
+      "expansion",
+      "risk-free trial",
+      "enterprise"
+    ],
+    "stage": "growth / public",
+    "metrics": {
+      "northStar": "land-and-expand via consumption pricing",
+      "after": "fueled the data-cloud category and land-and-expand growth",
+      "benchmark": "usage-based pricing: let a buyer try one workload then expand; consumption aligns cost with value"
+    },
+    "timeline": {
+      "duration": "ongoing"
+    }
+  },
+  {
+    "id": "hubspot-inbound-flywheel",
+    "company": "HubSpot",
+    "space": "Marketing / CRM software for SMBs",
+    "motion": "content",
+    "challenge": "search",
+    "summary": "Marketing platform that invented and sold through 'inbound marketing'.",
+    "play": "Founded on a category argument (inbound marketing) and sold through it: free content and free tools that rank in search and attract prospects at the moment of interest, converting them with the same methodology they preached (attract, engage, delight).",
+    "outcome": "The blog reached over 20M monthly visitors by 2024 and became one of the largest inbound-lead sources in SaaS, on the way to a ~$50B company.",
+    "sourceUrl": "https://growthhackers.com/growth-studies/hubspot/",
+    "tags": [
+      "search",
+      "content",
+      "inbound",
+      "seo",
+      "category creation",
+      "free tools",
+      "flywheel",
+      "blog",
+      "discoverability"
+    ],
+    "stage": "growth to public",
+    "metrics": {
+      "northStar": "blog organic traffic to inbound leads",
+      "after": "20M+ monthly blog visitors by 2024",
+      "benchmark": "content/inbound: own the educational search real estate for your buyer's problem",
+      "others": [
+        "became a ~$50B company"
+      ]
+    },
+    "timeline": {
+      "gtmStarted": "2006 (coined 'inbound')",
+      "duration": "multi-year compounding"
+    }
+  },
+  {
+    "id": "drift-conversational-marketing",
+    "company": "Drift",
+    "space": "Conversational marketing / chat for B2B",
+    "motion": "content",
+    "challenge": "awareness",
+    "summary": "B2B chat tool that created the 'conversational marketing' category.",
+    "play": "Refused to compete on chatbot features and instead created a category, 'conversational marketing', with a provocative 'Kill the Form' position attacking the lead-form waiting game. Evangelised the term everywhere (homepage, PR, a book) and targeted the neglected sales-and-marketing buyer while everyone else chased support.",
+    "outcome": "Popularised conversational marketing in 2016-2017 and became the category authority, growing fast on the back of the position.",
+    "sourceUrl": "https://profitsnack.com/p/drift-conversational-marketing-playbook",
+    "tags": [
+      "awareness",
+      "category creation",
+      "positioning",
+      "content",
+      "contrarian",
+      "kill the form",
+      "b2b",
+      "chat",
+      "demand gen"
+    ],
+    "stage": "growth (Series A-B)",
+    "metrics": {
+      "northStar": "category authority",
+      "after": "popularised conversational marketing, became the category reference",
+      "benchmark": "category creation: publish the definition (book, podcast) and become the authority"
+    },
+    "timeline": {
+      "campaignStarted": "2016",
+      "duration": "~2 years to authority"
+    }
+  },
+  {
+    "id": "figma-multiplayer-displacement",
+    "company": "Figma",
+    "space": "Interface design tools",
+    "motion": "PLG",
+    "challenge": "competitive",
+    "summary": "Browser-based, multiplayer design tool that displaced Sketch and Adobe.",
+    "play": "Won not on better drawing tools but on collaboration: built for the browser with real-time multiplayer, so sharing with non-designers went from export-and-email to 'here's a link'. More stakeholders in the file meant more seats and org-level network effects; a free tier made it the tool every design student learned on.",
+    "outcome": "Went from ~10% to ~90% of the UI-design market in five years and survived a $20B Adobe acquisition attempt; ~$749M revenue in 2024.",
+    "sourceUrl": "https://www.howtheygrow.co/p/how-figma-grows",
+    "tags": [
+      "competitive",
+      "displacement",
+      "plg",
+      "collaboration",
+      "multiplayer",
+      "design",
+      "network effects",
+      "free tier",
+      "browser"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "market share vs the incumbent",
+      "before": "~10% of the UI-design market",
+      "after": "~90% in five years",
+      "benchmark": "competitive PLG: a 10x wedge (real-time multiplayer, browser-native) + free-for-collaboration displaces the incumbent",
+      "others": [
+        "survived a $20B Adobe attempt",
+        "~$749M revenue 2024"
+      ]
+    },
+    "timeline": {
+      "duration": "5 years"
+    }
+  },
+  {
+    "id": "canva-templates-onboarding",
+    "company": "Canva",
+    "space": "Design software for non-designers",
+    "motion": "PLG",
+    "challenge": "activation",
+    "summary": "Design platform that made design accessible to everyone via templates.",
+    "play": "Made templates, not a blank canvas, the starting experience, killing the blank-page problem for non-designers, and paired it with a genuinely useful free tier. A user-generated template marketplace created a flywheel (more users -> more creators -> more templates -> more users) and drove international growth.",
+    "outcome": "Reached 150M+ monthly active users across 190 countries, a blueprint for PLG in mainstream (non-developer) markets.",
+    "sourceUrl": "https://growthcasestudies.com/p/canva-templates",
+    "tags": [
+      "activation",
+      "plg",
+      "templates",
+      "onboarding",
+      "freemium",
+      "marketplace",
+      "blank page problem",
+      "design",
+      "non-technical"
+    ],
+    "stage": "growth to scale",
+    "metrics": {
+      "northStar": "monthly active users",
+      "after": "150M+ MAU across 190 countries",
+      "benchmark": "mainstream PLG: templates are the first-value shortcut for non-expert users"
+    },
+    "timeline": {
+      "duration": "years"
+    }
+  },
+  {
+    "id": "snyk-developer-first-security",
+    "company": "Snyk",
+    "space": "Developer security / application security",
+    "motion": "PLG",
+    "challenge": "intent",
+    "summary": "Developer-first security that wins engineers then sells to security buyers.",
+    "play": "Coupled bottom-up product-led adoption among developers with enterprise sales to security leaders, a different buyer. Developers adopt the free tool and champion it internally; sales then engages decision-makers armed with proof points from real developer usage.",
+    "outcome": "Took two years and thousands of users to reach the first $100k ARR, but the dual motion scaled to $343M ARR and 3,000+ organisations; PLG drives 25%+ of new enterprise revenue.",
+    "sourceUrl": "https://www.unusual.vc/articles/how-snyk-created-developer-first-security-company",
+    "tags": [
+      "intent",
+      "bottom-up",
+      "plg",
+      "developer-first",
+      "security",
+      "two-persona",
+      "champion",
+      "sales-assist",
+      "shift left"
+    ],
+    "stage": "seed to growth",
+    "metrics": {
+      "northStar": "ARR via a dual PLG + sales motion",
+      "before": "2 years + thousands of users to the first $100k ARR",
+      "after": "$343M ARR, 3,000+ orgs; PLG drives 25%+ of new enterprise revenue",
+      "benchmark": "dev-first security: bottom-up adoption feeds top-down enterprise; expect a slow first $100k"
+    },
+    "timeline": {
+      "duration": "2 years to first $100k, then scaled"
+    }
+  },
+  {
+    "id": "twilio-developer-self-serve",
+    "company": "Twilio",
+    "space": "Communications APIs (developer infrastructure)",
+    "motion": "PLG",
+    "challenge": "activation",
+    "summary": "Developer-first communications API grown on self-serve adoption.",
+    "play": "Made the product trivial to integrate and self-serve, with AWS-style pay-as-you-go pricing (per message, per minute) so developers could start with minimal cost and scale, no sales friction. Early traction came from startups; Uber became a high-profile reference. Sales was added deliberately late.",
+    "outcome": "Grew from 20,000 developers in 2011 to 10M by 2020 and a $4B business, the source of its strength remaining developer-first self-serve.",
+    "sourceUrl": "https://first-mrr.com/study/twilio",
+    "tags": [
+      "activation",
+      "plg",
+      "developer-first",
+      "api",
+      "self-serve",
+      "pay as you go",
+      "usage-based",
+      "time to value",
+      "capital efficient"
+    ],
+    "stage": "growth to public",
+    "metrics": {
+      "northStar": "developer base",
+      "before": "20,000 developers (2011)",
+      "after": "10M by 2020, a $4B business",
+      "benchmark": "developer infra: self-serve API + docs; developers adopt then bring it to work"
+    },
+    "timeline": {
+      "gtmStarted": "2011",
+      "duration": "~9 years"
+    }
+  },
+  {
+    "id": "huggingface-github-of-ml",
+    "company": "Hugging Face",
+    "space": "Open-source AI / machine-learning platform",
+    "motion": "community",
+    "challenge": "community",
+    "summary": "The community hub for open machine-learning models, the 'GitHub of ML'.",
+    "play": "Gave away value first: open-sourced the Transformers library (a de-facto standard and a distribution channel) and built a hub where the community publishes models, datasets and fine-tunes. A decentralised R&D model leans on thousands of external contributors, iterating faster than fixed corporate labs, with enterprise monetisation layered on top.",
+    "outcome": "Grew to ~11M users, 2M+ public models and 500k+ datasets; Transformers passed 100k GitHub stars; reached a billion-dollar valuation.",
+    "sourceUrl": "https://medium.com/bofoss/hugging-face-aka-github-for-ai-models-105c3b112bcd",
+    "tags": [
+      "community",
+      "open source",
+      "ai",
+      "machine learning",
+      "ecosystem",
+      "give value first",
+      "developer",
+      "standard",
+      "open core"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "community assets (models, datasets, users)",
+      "after": "~11M users, 2M+ models, 500k+ datasets; Transformers 100k+ stars",
+      "benchmark": "community: become the shared registry/infrastructure the whole ecosystem uses",
+      "others": [
+        "billion-dollar valuation"
+      ]
+    },
+    "timeline": {
+      "duration": "multi-year"
+    }
+  },
+  {
+    "id": "calendly-viral-loop",
+    "company": "Calendly",
+    "space": "Scheduling software",
+    "motion": "PLG",
+    "challenge": "awareness",
+    "summary": "Scheduling tool whose every invite is an acquisition loop.",
+    "play": "Built virality into the core action: scheduling only matters with two people, so every Calendly link sent exposes the invitee to the product, who experiences the value first-hand and signs up to send their own, a self-perpetuating loop. Kept onboarding near-zero-friction and integrated with the tools people already used.",
+    "outcome": "Grew to 2M users by 2018 largely through the viral loop, reaching a $3B valuation; enterprise grew 61% YoY by late 2023.",
+    "sourceUrl": "https://openviewpartners.com/blog/how-calendly-harnesses-plg-and-virality-for-growth/",
+    "tags": [
+      "awareness",
+      "viral",
+      "plg",
+      "viral loop",
+      "word of mouth",
+      "self-serve",
+      "scheduling",
+      "network effect",
+      "bottom-up"
+    ],
+    "stage": "growth (bootstrapped then scaled)",
+    "metrics": {
+      "northStar": "viral user growth",
+      "after": "2M users by 2018, $3B valuation",
+      "benchmark": "PLG viral loop: every use exposes the product to a new person (the invitee)",
+      "others": [
+        "enterprise +61% YoY late 2023"
+      ],
+      "before": "120,000 users (2015)"
+    },
+    "timeline": {
+      "duration": "years"
+    }
+  },
+  {
+    "id": "atlassian-no-sales-flywheel",
+    "company": "Atlassian",
+    "space": "Developer + team collaboration software (Jira, Confluence)",
+    "motion": "PLG",
+    "challenge": "activation",
+    "summary": "Built a $60B+ company with essentially no traditional sales team.",
+    "play": "Ran a transparent, low-touch model: remove everything from the buyer's path, answer questions with docs and self-serve trials, and let a great product with passionate internal advocates sell itself. Reinvested the saved sales overhead into R&D and a partner/marketplace ecosystem.",
+    "outcome": "Reached a market cap over $60B and 300,000+ customers; spent only ~12-21% of revenue on customer acquisition versus a 50-100% SaaS median; the marketplace has 5,000+ apps.",
+    "sourceUrl": "https://review.firstround.com/unpacking-5-of-atlassians-most-unconventional-company-building-moves/",
+    "tags": [
+      "activation",
+      "plg",
+      "low-touch",
+      "no sales team",
+      "self-serve",
+      "flywheel",
+      "ecosystem",
+      "efficiency",
+      "marketplace"
+    ],
+    "stage": "growth to public",
+    "metrics": {
+      "northStar": "CAC efficiency (S&M % of revenue)",
+      "after": "~12-21% of revenue on acquisition vs a 50-100% SaaS median",
+      "benchmark": "PLG: low-touch self-serve + a marketplace keeps CAC far below the sales-led median",
+      "others": [
+        "$60B+ market cap",
+        "300,000+ customers",
+        "5,000+ marketplace apps"
+      ]
+    },
+    "timeline": {
+      "duration": "sustained"
+    }
+  },
+  {
+    "id": "shopify-app-ecosystem",
+    "company": "Shopify",
+    "space": "E-commerce platform",
+    "motion": "community",
+    "challenge": "community",
+    "summary": "Commerce platform whose partner + app ecosystem is the moat.",
+    "play": "Built a three-tier partner economy (agencies, developers, app vendors) with a free-to-join program, zero revenue minimums, and rewards (support, referrals, higher tiers) for commercial impact. A bigger merchant base pulls in more app and service partners, who make the platform more valuable, a self-reinforcing ecosystem competitors struggle to copy.",
+    "outcome": "The partner ecosystem processes $200B+ annually with 8,000+ apps; partner-powered work generated tens of billions in revenue, deepening Shopify's ~29% e-commerce share.",
+    "sourceUrl": "https://www.shopify.com/news/billion-dollar-ecosystem",
+    "tags": [
+      "community",
+      "ecosystem",
+      "partners",
+      "platform",
+      "app store",
+      "developers",
+      "marketplace",
+      "ecommerce",
+      "network effects"
+    ],
+    "stage": "growth to public",
+    "metrics": {
+      "northStar": "ecosystem GMV + partner revenue",
+      "after": "$200B+ processed annually, 8,000+ apps",
+      "benchmark": "platform/ecosystem: let partners build the long tail; their success compounds yours",
+      "others": [
+        "~29% e-commerce share"
+      ]
+    },
+    "timeline": {
+      "duration": "years"
+    }
+  },
+  {
+    "id": "gitlab-radical-transparency",
+    "company": "GitLab",
+    "space": "DevOps platform (open-core)",
+    "motion": "oss-conversion",
+    "challenge": "community",
+    "summary": "All-remote, open-core DevOps platform that markets through radical transparency.",
+    "play": "Made transparency the growth strategy: openly published not just the code but the roadmap, strategy, marketing playbook, and a ~2,000-page public handbook. That openness creates awareness and trust, recruits values-aligned people, and pulls faster feedback and contributions from outside the company.",
+    "outcome": "Grew to 30M+ users and a public DevOps platform from an open-source side project, with the public handbook doubling as a recruiting and culture engine.",
+    "sourceUrl": "https://blog.stoplight.io/3-lessons-from-gitlabs-open-source-product-marketing",
+    "tags": [
+      "community",
+      "transparency",
+      "open source",
+      "open core",
+      "content",
+      "handbook",
+      "trust",
+      "remote",
+      "developer"
+    ],
+    "stage": "growth to public",
+    "metrics": {
+      "northStar": "users + culture/recruiting via the handbook",
+      "after": "30M+ users; a public handbook",
+      "benchmark": "open-core + radical transparency: the public handbook is a recruiting, trust, and SEO engine"
+    },
+    "timeline": {
+      "duration": "multi-year"
+    }
+  },
+  {
+    "id": "toast-vertical-density-sales",
+    "company": "Toast",
+    "space": "Restaurant point-of-sale / vertical SaaS",
+    "motion": "sales-led",
+    "challenge": "prioritization",
+    "summary": "Restaurant vertical SaaS that wins through geographic field-sales density.",
+    "play": "Segmented by geographic density, not deal size: field reps own high-density areas, inside reps cover sparse ones. Winning a city stimulates organic growth because restaurant owners dine at and staff move between restaurants. Embedded payments lift LTV enough to justify boots-on-the-ground that pure-software peers cannot afford.",
+    "outcome": "In-person meetings convert far better; ~20% of deals come from referrals; Toast passed $1B ARR with 80k-85k customers, growing 50%+ YoY.",
+    "sourceUrl": "https://www.saastr.com/10-things-that-are-different-in-vertical-smb-sales-with-toasts-cro/",
+    "tags": [
+      "prioritization",
+      "sales-led",
+      "vertical saas",
+      "field sales",
+      "density",
+      "territory",
+      "embedded payments",
+      "referrals",
+      "smb"
+    ],
+    "stage": "growth to public",
+    "metrics": {
+      "northStar": "conversion via in-person sales + referral density",
+      "after": "~20% of deals from referrals; $1B+ ARR, 80-85k customers, 50%+ YoY",
+      "benchmark": "vertical SaaS field sales: geographic density + referrals lower CAC in one vertical"
+    },
+    "timeline": {
+      "duration": "years"
+    }
+  },
+  {
+    "id": "loom-async-video-virality",
+    "company": "Loom",
+    "space": "Async video messaging for work",
+    "motion": "PLG",
+    "challenge": "awareness",
+    "summary": "Async video tool that grew because every shared video is a demo.",
+    "play": "Made the product structurally viral: every Loom sent to a non-user is a product demo and a conversion opportunity, the recipient sees the branding, experiences async video, and can immediately record their own. Frictionless by design with no traditional marketing.",
+    "outcome": "Grew from ~1M users in 2019 to 14M+ and 200,000+ organisations on pure PLG; acquired by Atlassian for $975M in 2023.",
+    "sourceUrl": "https://www.kleinerperkins.com/case-study/loom/",
+    "tags": [
+      "awareness",
+      "viral",
+      "plg",
+      "async video",
+      "word of mouth",
+      "sharing loop",
+      "bottom-up",
+      "remote work",
+      "demo"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "user growth via a shared-video loop",
+      "before": "~1M users (2019)",
+      "after": "14M+ users, 200,000+ orgs",
+      "benchmark": "PLG viral loop: the shared artifact (a video link) exposes the product to every viewer",
+      "others": [
+        "acquired by Atlassian for $975M (2023)"
+      ]
+    },
+    "timeline": {
+      "duration": "~4 years"
+    }
+  },
+  {
+    "id": "mongodb-developer-led",
+    "company": "MongoDB",
+    "space": "Developer database (open-source + cloud)",
+    "motion": "oss-conversion",
+    "challenge": "intent",
+    "summary": "Developer database that lands free and expands via the Atlas cloud.",
+    "play": "Lowered the barrier with a free, open-source Community Edition and a free Atlas tier so developers spin up with no gatekeepers, then balanced bottom-up adoption with a high-touch enterprise sales motion for Fortune 500 deals. Customers start with a small cluster for a proof of concept and expand as data and performance demands grow.",
+    "outcome": "Atlas grew to ~73% of revenue; 65,200+ customers with a net ARR expansion rate of ~121%, all while keeping a developer-centric image.",
+    "sourceUrl": "https://medium.com/@takafumi.endo/mongodbs-ipo-story-a-startup-guide-to-developer-led-growth-e7249b109444",
+    "tags": [
+      "intent",
+      "plg",
+      "developer-led",
+      "free tier",
+      "land and expand",
+      "database",
+      "open source",
+      "cloud",
+      "expansion"
+    ],
+    "stage": "public",
+    "metrics": {
+      "northStar": "cloud (Atlas) revenue mix + net expansion",
+      "after": "Atlas ~73% of revenue; 65,200+ customers; NRR ~121%",
+      "benchmark": "developer database: free/open adoption feeds a cloud upsell; NRR ~120% is strong"
+    },
+    "timeline": {
+      "duration": "ongoing"
+    }
+  },
+  {
+    "id": "cloudflare-free-tier-acquisition",
+    "company": "Cloudflare",
+    "space": "Internet infrastructure / security + performance",
+    "motion": "PLG",
+    "challenge": "activation",
+    "summary": "Infrastructure platform that uses a free tier as its top acquisition channel.",
+    "play": "Used a generous free tier as the most effective acquisition tool in cloud infrastructure: zero entry cost means teams evaluate Cloudflare first. Paired it with high-quality technical blog posts that demonstrate each improvement, then laddered up from self-serve to enterprise sales using the size of the free base.",
+    "outcome": "Grew to 3M+ developers; Workers AI inference requests rose ~4,000% YoY by Q1 2026; the free-then-enterprise ladder became its growth engine.",
+    "sourceUrl": "https://www.reforge.com/blog/cloudflare-ladder-of-growth",
+    "tags": [
+      "activation",
+      "plg",
+      "free tier",
+      "bottom-up",
+      "developer",
+      "technical content",
+      "ladder",
+      "self-serve",
+      "infrastructure"
+    ],
+    "stage": "growth to public",
+    "metrics": {
+      "northStar": "developer base via a free-tier ladder",
+      "after": "3M+ developers; Workers AI inference +~4,000% YoY (Q1 2026)",
+      "benchmark": "infra PLG: a generous free tier is the top of the enterprise ladder"
+    },
+    "timeline": {
+      "duration": "years"
+    }
+  },
+  {
+    "id": "airbnb-supply-quality",
+    "company": "Airbnb",
+    "space": "Travel / accommodation marketplace",
+    "motion": "community",
+    "challenge": "activation",
+    "summary": "Marketplace that fixed supply quality by hand to unlock demand.",
+    "play": "Did things that don't scale on the supply side: founders went door to door photographing listings professionally because better photos convert far better, then offered free photography as a service. Earlier, one-click Craigslist cross-posting borrowed an existing audience for distribution.",
+    "outcome": "Professional photos lifted New York bookings 2-3x and improved conversion, referral rate and traffic; the manual supply-quality work seeded a $30B+ company.",
+    "sourceUrl": "https://producthabits.com/how-two-designers-created-airbnb-and-turned-it-into-a-30-billion-company/",
+    "tags": [
+      "activation",
+      "marketplace",
+      "supply",
+      "do things that dont scale",
+      "photography",
+      "conversion",
+      "distribution hack",
+      "two-sided",
+      "quality"
+    ],
+    "stage": "seed (early)",
+    "metrics": {
+      "northStar": "bookings/conversion from supply quality",
+      "after": "professional photos lifted NYC bookings 2-3x",
+      "benchmark": "marketplace seed: manual supply-quality work (do things that don't scale) seeds liquidity",
+      "others": [
+        "seeded a $30B+ company"
+      ],
+      "before": "$200/week in NYC revenue (doubled to $400/week after the professional-photo shoot)"
+    },
+    "timeline": {
+      "campaignStarted": "2011 (early)",
+      "duration": "manual, early-stage"
+    }
+  },
+  {
+    "id": "mailchimp-freemium-smb-brand",
+    "company": "Mailchimp",
+    "space": "Email marketing for small businesses",
+    "motion": "PLG",
+    "challenge": "awareness",
+    "summary": "Bootstrapped email tool that won SMBs with freemium and brand.",
+    "play": "Targeted small businesses everyone else ignored (more of them, less competition) and went freemium, inspired by free ice-cream samples. Every free-plan email carried a Mailchimp footer link, creating a viral loop, and a playful brand (the Freddie mascot) made it stand out in a saturated, boring category.",
+    "outcome": "Freemium took the user base from 85,000 to 450,000 in a year; Mailchimp bootstrapped to a $12B acquisition by Intuit.",
+    "sourceUrl": "https://bretwaters.medium.com/case-study-mailchimp-4923f3e610f0",
+    "tags": [
+      "awareness",
+      "freemium",
+      "smb",
+      "brand",
+      "differentiation",
+      "viral footer",
+      "bootstrapped",
+      "email",
+      "underserved segment"
+    ],
+    "stage": "bootstrapped growth",
+    "metrics": {
+      "northStar": "user base after the freemium switch",
+      "before": "85,000 users",
+      "after": "450,000 in a year",
+      "benchmark": "SMB freemium: a free tier + a memorable brand explodes a bottom-up SMB base",
+      "others": [
+        "bootstrapped to a $12B Intuit acquisition"
+      ]
+    },
+    "timeline": {
+      "duration": "1 year for the freemium jump"
+    }
+  },
+  {
+    "id": "duolingo-gamification-retention",
+    "company": "Duolingo",
+    "space": "Consumer language learning",
+    "motion": "PLG",
+    "challenge": "activation",
+    "summary": "Language app that turned learning into a habit with gamification.",
+    "play": "Engineered retention with layered gamification, streaks, XP, leaderboards, and small rewards calibrated to each stage of the journey, plus streak-saver notifications that fire before a user loses their streak. The habit loops drive daily return and natural sharing.",
+    "outcome": "Users are ~3x more likely to return daily with an active streak; DAU grew from ~5M (2020) to ~47.7M (2025) with ~80% of new users arriving organically.",
+    "sourceUrl": "https://nogood.io/blog/duolingo-case-study/",
+    "tags": [
+      "activation",
+      "retention",
+      "gamification",
+      "streaks",
+      "habit",
+      "engagement",
+      "plg",
+      "notifications",
+      "organic"
+    ],
+    "stage": "growth to public",
+    "metrics": {
+      "northStar": "DAU + daily-return via streaks",
+      "before": "~5M DAU (2020)",
+      "after": "~47.7M DAU (2025)",
+      "benchmark": "consumer retention: a streak mechanic makes users ~3x more likely to return daily",
+      "others": [
+        "~80% organic new users"
+      ]
+    },
+    "timeline": {
+      "duration": "~5 years"
+    }
+  },
+  {
+    "id": "zoom-frictionless-displacement",
+    "company": "Zoom",
+    "space": "Video conferencing",
+    "motion": "PLG",
+    "challenge": "competitive",
+    "summary": "Video tool that displaced incumbents by removing all friction to join.",
+    "play": "Bet that whoever removed adoption friction most completely would become the default, and aimed straight at WebEx/GoToMeeting weaknesses: a host generates a link in seconds and anyone joins from any device in one click with no mandatory account, versus complex scheduling, authentication, or pay-to-join.",
+    "outcome": "Ease of use (~92% on setup and use) and a frictionless free tier drove viral adoption, surging Zoom to the front during the remote-work shift.",
+    "sourceUrl": "https://www.markhub24.com/post/zoom-s-viral-adoption-through-freemium-access",
+    "tags": [
+      "competitive",
+      "displacement",
+      "plg",
+      "freemium",
+      "frictionless",
+      "ease of use",
+      "viral",
+      "video",
+      "default"
+    ],
+    "stage": "growth to public",
+    "metrics": {
+      "northStar": "viral adoption via a frictionless UX",
+      "after": "~92% ease-of-use; surged during the remote-work shift",
+      "benchmark": "competitive PLG: win on the single dimension (it just works, no login to join) incumbents fumble"
+    },
+    "timeline": {
+      "duration": "accelerated 2020"
+    }
+  },
+  {
+    "id": "amplitude-pql-scoring",
+    "company": "Amplitude",
+    "space": "Product analytics",
+    "motion": "PLG",
+    "challenge": "prioritization",
+    "summary": "Product analytics company that prioritises sales with product-qualified accounts.",
+    "play": "Used product usage to decide who sales should chase: score product-qualified leads and accounts on feature-adoption frequency, depth of usage, session duration, onboarding completion and integrations, then route the strongest to sales instead of treating all leads alike.",
+    "outcome": "Amplitude found product-qualified accounts ~3x more likely to convert than standard accounts; tracking PQLs is associated with ~61% faster growth.",
+    "sourceUrl": "https://amplitude.com/blog/product-led-growth-enhances-sales-efforts",
+    "tags": [
+      "prioritization",
+      "plg",
+      "product qualified lead",
+      "pql",
+      "pqa",
+      "lead scoring",
+      "sales routing",
+      "usage signals",
+      "conversion"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "PQL conversion lift",
+      "after": "product-qualified accounts ~3x more likely to convert; PQL tracking ~61% faster growth",
+      "benchmark": "PLG prioritization: score accounts by product usage; PQLs convert far better than MQLs"
+    },
+    "timeline": {
+      "duration": "ongoing"
+    }
+  },
+  {
+    "id": "chatgpt-free-viral-launch",
+    "company": "OpenAI (ChatGPT)",
+    "space": "Consumer AI assistant",
+    "motion": "PLG",
+    "challenge": "awareness",
+    "summary": "AI chatbot that became the fastest-growing consumer product in history.",
+    "play": "Launched ChatGPT free in November 2022 and let an insanely useful product spread purely by word of mouth, no Super Bowl ads, no influencer campaigns, no growth hacks. Zero cost and ease of use removed every barrier to trying it.",
+    "outcome": "1M users in 5 days and ~100M monthly in two months (a record), reaching ~900M weekly active users by early 2026, essentially zero marketing spend.",
+    "sourceUrl": "https://time.com/6253615/chatgpt-fastest-growing/",
+    "tags": [
+      "awareness",
+      "viral",
+      "plg",
+      "free",
+      "word of mouth",
+      "ai",
+      "consumer",
+      "launch",
+      "ease of use"
+    ],
+    "stage": "growth (OpenAI)",
+    "metrics": {
+      "northStar": "user growth from a free viral launch",
+      "before": "0",
+      "after": "1M in 5 days, ~100M monthly in 2 months, ~900M WAU by early 2026",
+      "benchmark": "consumer AI: a free, shareable, magical product needs ~zero marketing",
+      "others": [
+        "record-fastest to 100M"
+      ]
+    },
+    "timeline": {
+      "campaignStarted": "Nov 2022",
+      "duration": "5 days to 1M"
+    }
+  },
+  {
+    "id": "brex-startup-beachhead",
+    "company": "Brex",
+    "space": "Corporate cards / fintech",
+    "motion": "PLG",
+    "challenge": "competitive",
+    "summary": "Fintech that wedged into an underserved beachhead (startups) incumbents ignored.",
+    "play": "Picked a sharp beachhead the incumbents underserved, venture-backed startups, and removed their specific friction: a corporate card with no personal guarantee, underwritten on business cash flow and funding instead of a founder's credit score, approved in five minutes. Won the niche fast, then expanded into a broader financial operating system.",
+    "outcome": "Went from a 100-startup private beta to thousands of customers in under six months, then built out cards, banking, bill pay, travel and spend management.",
+    "sourceUrl": "https://research.contrary.com/company/brex",
+    "tags": [
+      "competitive",
+      "beachhead",
+      "niche",
+      "wedge",
+      "fintech",
+      "underserved",
+      "icp",
+      "startups",
+      "expansion"
+    ],
+    "stage": "seed to growth",
+    "metrics": {
+      "northStar": "beachhead expansion",
+      "before": "a 100-startup private beta",
+      "after": "thousands of customers in under six months",
+      "benchmark": "beachhead: win one underserved segment (startups banks reject) completely, then expand the product surface",
+      "others": [
+        "expanded to banking, bill pay, travel"
+      ]
+    },
+    "timeline": {
+      "duration": "<6 months for the beachhead"
+    }
+  },
+  {
+    "id": "1password-consumer-to-enterprise",
+    "company": "1Password",
+    "space": "Password / identity security",
+    "motion": "PLG",
+    "challenge": "intent",
+    "summary": "Consumer password manager that climbed into enterprise identity security.",
+    "play": "Landed bottom-up where users already trusted it (consumer password management), then launched a dedicated enterprise tier in 2018 to sell to IT as B2B SaaS sprawl and remote work created the need. Consumer love became the wedge for the enterprise buyer, expanded with channel partners and compliance.",
+    "outcome": "Hit 50,000 paying business customers by 2019; passed $400M ARR with 75%+ of revenue now from businesses and ~70% CAGR among $100K+ customers.",
+    "sourceUrl": "https://research.contrary.com/company/1password",
+    "tags": [
+      "intent",
+      "bottom-up",
+      "plg",
+      "consumer to enterprise",
+      "security",
+      "identity",
+      "land and expand",
+      "channel",
+      "trust"
+    ],
+    "stage": "growth (bootstrapped then raised)",
+    "metrics": {
+      "northStar": "business revenue mix / ARR",
+      "after": "50,000 paying business customers by 2019; $400M+ ARR, 75%+ from business",
+      "benchmark": "consumer to enterprise: a beloved consumer product is the trojan horse into the workplace",
+      "others": [
+        "~70% CAGR among $100K+ customers"
+      ]
+    },
+    "timeline": {
+      "duration": "years"
+    }
+  },
+  {
+    "id": "segment-developer-cdp",
+    "company": "Segment",
+    "space": "Customer data platform (developer infrastructure)",
+    "motion": "PLG",
+    "challenge": "activation",
+    "summary": "Developer-first customer data platform won on integration breadth + ease.",
+    "play": "Made developer experience the wedge: a single API call routes events to 700+ destinations without changing source code per tool, with clean SDKs across web, mobile and server. Easy setup and the largest integration catalogue became the defining strength developers cite.",
+    "outcome": "Grew from a YC startup to a $3.2B acquisition by Twilio (2020) with 700+ connectors; customers like IBM saw large revenue lift from the data foundation.",
+    "sourceUrl": "https://dayzero.substack.com/p/twilios-segment-a-customer-data-platform",
+    "tags": [
+      "activation",
+      "developer-first",
+      "plg",
+      "api",
+      "integrations",
+      "customer data platform",
+      "ease of setup",
+      "time to value",
+      "infrastructure"
+    ],
+    "stage": "seed to growth",
+    "metrics": {
+      "northStar": "developer adoption to platform",
+      "after": "YC startup to a $3.2B Twilio acquisition (2020), 700+ connectors",
+      "benchmark": "developer infra: one easy-to-install SDK (analytics.js) is the wedge into the data platform"
+    },
+    "timeline": {
+      "gtmStarted": "2012",
+      "duration": "~8 years to acquisition"
+    }
+  },
+  {
+    "id": "cursor-plg-bottom-up",
+    "company": "Cursor (Anysphere)",
+    "space": "AI code editor / developer tools",
+    "motion": "PLG",
+    "challenge": "activation",
+    "summary": "AI-native code editor that became the fastest-growing SaaS in history.",
+    "play": "Pure bottom-up PLG with no marketing spend: ship an AI code editor so obviously useful that individual developers adopt it for free, hit the limits of the free tier and convert themselves, then pull it into their teams and employers. Let the product and word of mouth do the selling.",
+    "outcome": "Reached $100M ARR by January 2025 (the fastest any SaaS has hit that milestone, with no marketing spend), accelerated from $100M to $500M ARR between January and May 2025, crossed $1B by November 2025 and $2B by February 2026, with over 1M daily active users and 70% of the Fortune 1000.",
+    "sourceUrl": "https://thenextweb.com/news/cursor-anysphere-2-billion-funding-50-billion-valuation-ai-coding",
+    "tags": [
+      "activation",
+      "plg",
+      "bottom-up",
+      "developer tools",
+      "ai",
+      "free tier",
+      "product-led",
+      "word of mouth",
+      "conversion"
+    ],
+    "stage": "seed to growth",
+    "metrics": {
+      "northStar": "ARR (bottom-up developer PLG)",
+      "before": "$0",
+      "after": "$100M ARR by Jan 2025 (fastest SaaS ever), $500M by May 2025, $1B by Nov 2025, $2B by Feb 2026",
+      "benchmark": "AI dev tool PLG: an insanely good product + zero marketing can hit $100M ARR in ~a year",
+      "others": [
+        "1M+ DAU",
+        "70% of the Fortune 1000"
+      ]
+    },
+    "timeline": {
+      "campaignStarted": "2023",
+      "duration": "~1 year to $100M ARR"
+    }
+  },
+  {
+    "id": "lovable-viral-vibe-coding",
+    "company": "Lovable",
+    "space": "AI app builder / vibe coding",
+    "motion": "PLG",
+    "challenge": "awareness",
+    "summary": "AI app builder that went from open-source project to the fastest-growing startup in the world.",
+    "play": "Turned an open-source AI app-builder into a viral product-led wedge: let anyone build a real app from a text prompt for free, made the output instantly shareable so every project became a piece of distribution, and rode the vibe-coding wave on social.",
+    "outcome": "Passed $100M ARR just 8 months after its first $1M (the fastest in the world), doubled to $200M four months later and crossed $400M by February 2026, with more than 100,000 new projects built daily and roughly 8M users, customers including Klarna, Uber and Zendesk.",
+    "sourceUrl": "https://techcrunch.com/2025/12/18/vibe-coding-startup-lovable-raises-330m-at-a-6-6b-valuation/",
+    "tags": [
+      "awareness",
+      "viral",
+      "plg",
+      "ai",
+      "vibe coding",
+      "open source",
+      "shareable",
+      "word of mouth",
+      "no-code"
+    ],
+    "stage": "seed to growth",
+    "metrics": {
+      "northStar": "ARR speed",
+      "before": "$1M ARR",
+      "after": "$100M ARR 8 months later (fastest ever), $200M +4mo, $400M by Feb 2026",
+      "benchmark": "consumer AI PLG: a viral, shareable build-anything product compounds ARR at record speed",
+      "others": [
+        "100,000+ projects/day",
+        "~8M users",
+        "Klarna, Uber, Zendesk"
+      ]
+    },
+    "timeline": {
+      "duration": "8 months $1M to $100M"
+    }
+  },
+  {
+    "id": "ollama-oss-default",
+    "company": "Ollama",
+    "space": "Local LLM runtime / open-source AI infrastructure",
+    "motion": "community",
+    "challenge": "community",
+    "summary": "Open-source tool that became the default way developers run LLMs locally.",
+    "play": "Owned a single painful job (run a local model with one command, no CUDA PhD needed) and solved it so cleanly in open source that it became the default answer to 'how do I run a local LLM', compounding through GitHub, integrations and an ecosystem of tools built on top.",
+    "outcome": "Grew to roughly 172,000 GitHub stars and from about 100K monthly downloads in early 2023 to 52M monthly downloads by early 2026 (a ~520x increase), becoming the de facto standard for local LLM inference.",
+    "sourceUrl": "https://github.com/ollama/ollama",
+    "tags": [
+      "community",
+      "open source",
+      "ai",
+      "developer tools",
+      "local llm",
+      "github",
+      "ecosystem",
+      "default",
+      "infrastructure"
+    ],
+    "stage": "early OSS",
+    "metrics": {
+      "northStar": "downloads / stars as the default",
+      "before": "~100K monthly downloads (early 2023)",
+      "after": "52M monthly downloads (early 2026, ~520x), ~172,000 stars",
+      "benchmark": "OSS default: make the painful thing (running a local LLM) one command; become the standard"
+    },
+    "timeline": {
+      "gtmStarted": "2023",
+      "duration": "~3 years to 520x"
+    }
+  },
+  {
+    "id": "resend-oss-wedge",
+    "company": "Resend",
+    "space": "Developer email API",
+    "motion": "content",
+    "challenge": "activation",
+    "summary": "Developer-first email API that grew on developer experience and an open-source wedge.",
+    "play": "Won developers with experience, not features: build the cleanest email API with first-class React and Next.js support, and ship a free open-source tool (React Email) that developers adopt on its own merit, which then pulls them into the paid API. Be 'the Stripe for Email'.",
+    "outcome": "The open-source React Email project passed 12,000+ GitHub stars and became the on-ramp to the paid API; Paul Graham called Resend 'the Stripe for Email', and it became a default choice for developer transactional and product email.",
+    "sourceUrl": "https://blog.railway.com/p/zeno-rocha-resend",
+    "tags": [
+      "activation",
+      "content",
+      "developer experience",
+      "open source",
+      "email",
+      "api",
+      "react",
+      "wedge",
+      "plg"
+    ],
+    "stage": "seed",
+    "metrics": {
+      "northStar": "OSS on-ramp to the paid API",
+      "after": "React Email 12,000+ stars; the default for developer email",
+      "benchmark": "OSS wedge: open-source the tool developers need, convert to the paid API on the same journey",
+      "others": [
+        "Paul Graham: 'the Stripe for Email'"
+      ]
+    },
+    "timeline": {
+      "gtmStarted": "2023",
+      "duration": "ongoing"
+    }
+  },
+  {
+    "id": "clerk-dx-displacement",
+    "company": "Clerk",
+    "space": "Authentication / user management for developers",
+    "motion": "PLG",
+    "challenge": "competitive",
+    "summary": "Developer-first auth that displaced incumbents with drop-in components and DX.",
+    "play": "Beat entrenched auth incumbents on developer experience: drop-in React components and a few lines of code instead of weeks of integration, a generous free tier for bottom-up adoption, and a strategic Stripe partnership to expand from auth into billing.",
+    "outcome": "Reached over 16M end-users under management and more than one new sign-up per second across SaaS, fintech and e-commerce, with around 1,300 paying customers, on the way to a $30M Series B (with Stripe participating).",
+    "sourceUrl": "https://techcrunch.com/2024/01/23/clerk-the-authentication-startup-lands-30m-and-inks-a-strategic-deal-with-stripe/",
+    "tags": [
+      "competitive",
+      "plg",
+      "developer experience",
+      "authentication",
+      "drop-in",
+      "free tier",
+      "displacement",
+      "partnership",
+      "react"
+    ],
+    "stage": "seed to Series B",
+    "metrics": {
+      "northStar": "end-users managed / signups",
+      "after": "16M+ end-users, >1 signup/second, ~1,300 paying customers",
+      "benchmark": "competitive DX: out-execute the incumbent (Auth0) on developer experience for a modern stack",
+      "others": [
+        "$30M Series B, Stripe participating"
+      ]
+    },
+    "timeline": {
+      "duration": "to Series B"
+    }
+  },
+  {
+    "id": "neon-ai-agent-intent",
+    "company": "Neon",
+    "space": "Serverless Postgres / database infrastructure",
+    "motion": "oss-conversion",
+    "challenge": "intent",
+    "summary": "Serverless Postgres that rode the AI-agent wave to a $1B acquisition.",
+    "play": "Made Postgres instant and serverless (database branching, scale-to-zero) so it was trivial for both developers and AI agents to provision, then leaned into the agent wave: position as the database that AI agents spin up automatically, turning agent activity into the dominant new source of demand.",
+    "outcome": "Grew organically to 18,000+ customers through open-source stars and word of mouth, and reached the point where over 80% of databases provisioned were created automatically by AI agents rather than humans, leading to a ~$1B acquisition by Databricks in 2025.",
+    "sourceUrl": "https://www.databricks.com/company/newsroom/press-releases/databricks-agrees-acquire-neon-help-developers-deliver-ai-systems",
+    "tags": [
+      "intent",
+      "plg",
+      "database",
+      "postgres",
+      "serverless",
+      "ai agents",
+      "open source",
+      "infrastructure",
+      "word of mouth"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "AI-agent-provisioned databases",
+      "after": "18,000+ customers; >80% of databases created by AI agents",
+      "benchmark": "AI-native intent: instant, branchable, serverless infra is what agents pick; ride the agent wave",
+      "others": [
+        "~$1B acquisition by Databricks 2025"
+      ],
+      "before": "~30% of databases created by AI agents (at GA)"
+    },
+    "timeline": {
+      "duration": "to the 2025 acquisition"
+    }
+  },
+  {
+    "id": "langchain-oss-standard",
+    "company": "LangChain",
+    "space": "LLM application framework / AI developer tools",
+    "motion": "community",
+    "challenge": "community",
+    "summary": "Open-source framework that became the default way developers build LLM apps.",
+    "play": "Released an open-source framework at exactly the moment developers needed a way to build on LLMs, shipped fast against community feedback, and let an explosion of tutorials, integrations and third-party tools make it the default vocabulary for LLM app development.",
+    "outcome": "Became the fastest-growing repository on GitHub within eight weeks of its October 2022 launch, surpassed 100,000 stars (about 136K), reached roughly 90M monthly Python downloads across LangChain and LangGraph, and powered 132K+ LLM applications.",
+    "sourceUrl": "https://research.contrary.com/company/langchain",
+    "tags": [
+      "community",
+      "open source",
+      "ai",
+      "framework",
+      "llm",
+      "github",
+      "ecosystem",
+      "timing",
+      "developer tools"
+    ],
+    "stage": "seed",
+    "metrics": {
+      "northStar": "GitHub growth as the standard",
+      "after": "fastest-growing GitHub repo within 8 weeks; ~136K stars; ~90M monthly Python downloads; 132K+ apps",
+      "benchmark": "OSS standard: be first + easiest at the exact moment a new category (LLM apps) explodes"
+    },
+    "timeline": {
+      "campaignStarted": "Oct 2022",
+      "duration": "8 weeks to fastest-growing"
+    }
+  },
+  {
+    "id": "elevenlabs-plg-to-enterprise",
+    "company": "ElevenLabs",
+    "space": "AI voice / audio APIs",
+    "motion": "PLG",
+    "challenge": "awareness",
+    "summary": "AI voice platform that scaled from a viral free tool to enterprise revenue.",
+    "play": "Led with a free, jaw-dropping product that creators shared everywhere (the demo is the marketing), built a developer API and creator marketplace on top, then layered enterprise sales on the awareness that bottom-up usage had created.",
+    "outcome": "Took 20 months to reach $100M ARR, then 10 months to $200M and 5 months to $330M (closing 2025 near $350M and crossing $500M in early 2026), used by 41% of the Fortune 500, at an $11B valuation.",
+    "sourceUrl": "https://elevenlabs.io/blog/500m-arr-and-new-investors",
+    "tags": [
+      "awareness",
+      "plg",
+      "ai",
+      "voice",
+      "viral",
+      "free",
+      "creators",
+      "api",
+      "enterprise"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "ARR ramp",
+      "before": "$100M ARR (20 months)",
+      "after": "$200M +10mo, $330M +5mo, ~$500M early 2026",
+      "benchmark": "AI API PLG to enterprise: a best-in-class model + self-serve, then land the Fortune 500",
+      "others": [
+        "41% of the Fortune 500",
+        "$11B valuation"
+      ]
+    },
+    "timeline": {
+      "duration": "20 months to $100M ARR"
+    }
+  },
+  {
+    "id": "clay-gtm-engineer-category",
+    "company": "Clay",
+    "space": "GTM data enrichment / sales automation",
+    "motion": "community",
+    "challenge": "community",
+    "summary": "GTM data platform that created a new job category and a community around it.",
+    "play": "Created and named a new practitioner category, the 'GTM Engineer', and built the community and education around it (clubs, agencies, certifications) so that learning the tool became a career path. The community generates demand, agencies and a self-reinforcing ecosystem.",
+    "outcome": "Scaled from $1M to $100M ARR in two years to a $3.1B valuation, spawning thousands of GTM-Engineer job openings, hundreds of agencies and 60+ self-organized Clay clubs worldwide, with 10,000+ customers including OpenAI, Anthropic, Canva and Rippling.",
+    "sourceUrl": "https://www.clay.com/blog/100m-arr",
+    "tags": [
+      "community",
+      "category creation",
+      "gtm",
+      "sales",
+      "data enrichment",
+      "ecosystem",
+      "education",
+      "agencies",
+      "movement"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "ARR + category/community",
+      "before": "$1M ARR",
+      "after": "$100M ARR in 2 years, $3.1B valuation",
+      "benchmark": "category + community: create a job title (GTM Engineer) and a community around your tool",
+      "others": [
+        "60+ Clay clubs",
+        "10,000+ customers: OpenAI, Anthropic, Canva, Rippling"
+      ]
+    },
+    "timeline": {
+      "duration": "2 years $1M to $100M"
+    }
+  },
+  {
+    "id": "perplexity-distribution-partnerships",
+    "company": "Perplexity",
+    "space": "AI answer engine / consumer search",
+    "motion": "PLG",
+    "challenge": "awareness",
+    "summary": "AI answer engine that grew through word of mouth and distribution partnerships, not ads.",
+    "play": "Grew with effectively no advertising budget: a genuinely better free product spread by word of mouth, then accelerated through distribution partnerships (bundling Pro into a telecom's mobile plans) to win whole markets at once.",
+    "outcome": "Reached 45M+ monthly active users (over 100% growth from 22M at the start of 2025) and roughly $450M ARR at a $20B valuation (a 40x jump in under two years); after Airtel bundled free Perplexity Pro, its India user base grew 640% year over year.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Perplexity_AI",
+    "tags": [
+      "awareness",
+      "plg",
+      "ai",
+      "search",
+      "word of mouth",
+      "distribution",
+      "partnerships",
+      "bundling",
+      "consumer"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "MAU + distribution deals",
+      "before": "22M MAU (start of 2025)",
+      "after": "45M+ MAU, ~$450M ARR, $20B valuation",
+      "benchmark": "consumer AI distribution: bundle deals (telco) can add users faster than ads",
+      "others": [
+        "India +640% YoY after the Airtel bundle"
+      ]
+    },
+    "timeline": {
+      "duration": "1 year"
+    }
+  },
+  {
+    "id": "astro-content-search",
+    "company": "Astro",
+    "space": "Web framework for content-driven sites",
+    "motion": "content",
+    "challenge": "search",
+    "summary": "Open-source web framework that won the content-site niche through docs and content.",
+    "play": "Picked a sharp, ownable position ('the web framework for content-driven websites'), then made discoverability the strategy: exceptional docs, content and a performance story that gets cited, so teams searching for the fastest way to build content sites keep finding Astro.",
+    "outcome": "Grew to roughly 55,000 GitHub stars and a ~1,340x increase in active domains (from 29 in 2021 to ~38,861 by April 2025), ranked the 4th most admired web framework in the 2025 Stack Overflow survey, with adopters including IKEA, Visa and Bloomberg.",
+    "sourceUrl": "https://github.com/withastro/astro",
+    "tags": [
+      "search",
+      "content",
+      "open source",
+      "web framework",
+      "docs",
+      "positioning",
+      "performance",
+      "discoverability",
+      "developer tools"
+    ],
+    "stage": "seed to growth (OSS)",
+    "metrics": {
+      "northStar": "active domains / adoption",
+      "before": "29 active domains (2021)",
+      "after": "~38,861 by Apr 2025 (~1,340x), ~55,000 stars",
+      "benchmark": "content framework: win the content/docs-site niche with a real perf wedge (islands, zero-JS)",
+      "others": [
+        "4th most admired framework, 2025 SO survey",
+        "IKEA, Visa, Bloomberg"
+      ]
+    },
+    "timeline": {
+      "gtmStarted": "2021",
+      "duration": "~4 years"
+    }
+  },
+  {
+    "id": "windsurf-enterprise-competitive",
+    "company": "Windsurf (Codeium)",
+    "space": "AI IDE / developer tools",
+    "motion": "sales-led",
+    "challenge": "competitive",
+    "summary": "AI IDE that carved out enterprise share in a market dominated by Cursor and Copilot.",
+    "play": "Differentiated in a crowded AI-coding market by going hard at the enterprise: ship an agent-first IDE and win on security, on-prem and the needs larger orgs have that the bottom-up leaders underserved, then let enterprise land-and-expand compound.",
+    "outcome": "Reached about $82M ARR with enterprise revenue doubling quarter over quarter and 350+ enterprise customers, making it the strongest independent AI IDE outside Cursor, which drove competing acquisition offers (a ~$2.4B Google licensing deal and a Cognition acquisition).",
+    "sourceUrl": "https://sacra.com/c/codeium/",
+    "tags": [
+      "competitive",
+      "sales-led",
+      "ai",
+      "ide",
+      "enterprise",
+      "developer tools",
+      "land and expand",
+      "security",
+      "differentiation"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "enterprise ARR",
+      "after": "~$82M ARR, enterprise doubling QoQ, 350+ enterprise customers",
+      "benchmark": "competitive enterprise: differentiate on enterprise-grade (security, deployment) where the PLG leader is thin",
+      "others": [
+        "a ~$2.4B Google licensing deal / Cognition acquisition"
+      ]
+    },
+    "timeline": {
+      "duration": "to 2025"
+    }
+  },
+  {
+    "id": "retool-internal-tools-expand",
+    "company": "Retool",
+    "space": "Internal-tools builder / low-code developer platform",
+    "motion": "PLG",
+    "challenge": "prioritization",
+    "summary": "Low-code platform for building internal tools fast.",
+    "play": "Landed bottom-up in one engineering team with prebuilt components and templates that turn an internal app from a week of work into an afternoon, then let sales prioritise accounts where internal-tool usage was visibly spreading team to team (the expansion signal), instead of chasing cold logos.",
+    "outcome": "Reached a $3.2B valuation and is used across large enterprises like DoorDash, Brex, Coinbase and NBC, with internal-tool sprawl driving land-and-expand.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Retool_(software)",
+    "tags": [
+      "prioritization",
+      "internal tools",
+      "low-code",
+      "developer tools",
+      "land and expand",
+      "PLG",
+      "bottom-up",
+      "expansion signal"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "seat/app expansion within an account",
+      "after": "$3.2B valuation, adopted across large enterprises",
+      "benchmark": "PLG expansion: rank accounts by spreading internal usage, not firmographics; that usage IS the intent signal",
+      "others": [
+        "customers DoorDash, Brex, Coinbase, NBC"
+      ]
+    },
+    "timeline": {
+      "gtmStarted": "2017",
+      "duration": "multi-year land-and-expand"
+    }
+  },
+  {
+    "id": "sentry-open-source-activation",
+    "company": "Sentry",
+    "space": "Application error monitoring / observability for developers",
+    "motion": "oss-conversion",
+    "challenge": "activation",
+    "summary": "Open-source error and performance monitoring for developers.",
+    "play": "Made the first-value moment tiny: install an SDK, get your first real stack trace in minutes, all from open-source code a developer already trusts, then converted that habit into the paid cloud once a team needed retention and volume.",
+    "outcome": "Grew to roughly 90,000+ organisations and became a default in developer error monitoring, with an open-source core that seeded adoption before monetisation.",
+    "sourceUrl": "https://sentry.io/about/",
+    "tags": [
+      "activation",
+      "open source",
+      "error monitoring",
+      "observability",
+      "developer tools",
+      "PLG",
+      "SDK",
+      "time to value"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "time-to-first-error-captured (activation)",
+      "after": "~90,000+ organisations using it",
+      "benchmark": "dev tool activation: first real value in minutes from a one-line SDK install is the bar",
+      "others": [
+        "open-source core"
+      ]
+    },
+    "timeline": {
+      "gtmStarted": "2012",
+      "duration": "multi-year"
+    }
+  },
+  {
+    "id": "tailscale-bottom-up-network",
+    "company": "Tailscale",
+    "space": "Mesh VPN / zero-config networking for developers",
+    "motion": "oss-conversion",
+    "challenge": "intent",
+    "summary": "WireGuard-based mesh VPN that just works with zero config.",
+    "play": "Won a single developer personally (it connects two machines in under a minute with no config), then rode that individual love into the team and the company; the personal-then-team install pattern is the readiness signal a sales team can act on.",
+    "outcome": "Grew to millions of devices and thousands of businesses on developer word of mouth, reaching a reported ~$1.5B+ valuation, with a famously high NPS driving organic spread.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tailscale",
+    "tags": [
+      "intent",
+      "networking",
+      "VPN",
+      "developer tools",
+      "bottom-up",
+      "PLG",
+      "word of mouth",
+      "wireguard"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "personal install converting to a team/company account",
+      "after": "millions of devices, thousands of businesses, ~$1.5B+ valuation",
+      "benchmark": "bottom-up intent: a personal install that pulls in teammates is a stronger buy signal than a demo request"
+    },
+    "timeline": {
+      "gtmStarted": "2019",
+      "duration": "multi-year organic"
+    }
+  },
+  {
+    "id": "hashicorp-open-core-land-expand",
+    "company": "HashiCorp",
+    "space": "Infrastructure automation (Terraform, Vault, Consul)",
+    "motion": "oss-conversion",
+    "challenge": "intent",
+    "summary": "Open-source infrastructure tools with a commercial cloud/enterprise tier.",
+    "play": "Gave away powerful open-source tools (Terraform, Vault) that developers adopted individually, then monetised the collaboration, governance and scale features a team needs once the OSS tool was load-bearing, a textbook open-core land-and-expand.",
+    "outcome": "Reached a public-company scale with a trailing net revenue retention historically in the ~115-127% range, and was acquired by IBM for ~$6.4B in 2024.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/HashiCorp",
+    "tags": [
+      "intent",
+      "infrastructure",
+      "open source",
+      "open core",
+      "devops",
+      "terraform",
+      "land and expand",
+      "net retention"
+    ],
+    "stage": "public",
+    "metrics": {
+      "northStar": "net revenue retention (expansion)",
+      "after": "NRR historically ~115-127%; ~$6.4B IBM acquisition (2024)",
+      "benchmark": "open-core: monetize the team/governance layer once the free tool is load-bearing; NRR >120% is strong"
+    },
+    "timeline": {
+      "gtmStarted": "2012",
+      "duration": "multi-year to IPO and acquisition"
+    }
+  },
+  {
+    "id": "grafana-big-tent-community",
+    "company": "Grafana Labs",
+    "space": "Open-source observability / dashboards",
+    "motion": "oss-conversion",
+    "challenge": "community",
+    "summary": "Open-source dashboards and observability with a 'big tent' philosophy.",
+    "play": "Ran a 'big tent' open-source strategy: integrate with everything (including competitors' data sources) so Grafana became the neutral visualization layer everyone standardises on, then monetised Grafana Cloud and Enterprise on top of the massive install base.",
+    "outcome": "Grew to roughly 20M+ users and a reported ~$6B valuation, with the open-source project as the top of the funnel for the paid cloud.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grafana",
+    "tags": [
+      "community",
+      "observability",
+      "open source",
+      "dashboards",
+      "big tent",
+      "devops",
+      "grafana cloud",
+      "monitoring"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "open-source install base feeding paid cloud",
+      "after": "~20M+ users, ~$6B valuation",
+      "benchmark": "community/open-core: be the neutral layer that integrates with everything, then upsell the managed tier"
+    },
+    "timeline": {
+      "gtmStarted": "2014",
+      "duration": "multi-year"
+    }
+  },
+  {
+    "id": "auth0-developer-docs-search",
+    "company": "Auth0",
+    "space": "Authentication / identity for developers",
+    "motion": "content",
+    "challenge": "search",
+    "summary": "Developer-first identity platform (login, SSO, MFA).",
+    "play": "Owned the buyer-intent search real estate for identity: deep docs plus a large library of framework-specific 'how to add login to X' content and educational guides captured developers at the exact moment they were implementing auth, then converted them into self-serve accounts.",
+    "outcome": "Built a developer-led identity business acquired by Okta for ~$6.5B in 2021, with content and docs as a primary top-of-funnel.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Auth0",
+    "tags": [
+      "search",
+      "authentication",
+      "identity",
+      "content",
+      "developer tools",
+      "docs",
+      "SEO",
+      "programmatic content"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "developer signups from intent-stage search/docs",
+      "after": "~$6.5B Okta acquisition (2021)",
+      "benchmark": "developer search: rank for 'add login to {framework}' at the implementation moment, not brand terms"
+    },
+    "timeline": {
+      "gtmStarted": "2013",
+      "duration": "~8 years to acquisition"
+    }
+  },
+  {
+    "id": "confluent-kafka-oss-to-cloud",
+    "company": "Confluent",
+    "space": "Data streaming / event platform (Apache Kafka)",
+    "motion": "oss-conversion",
+    "challenge": "intent",
+    "summary": "Commercial platform built on the open-source Apache Kafka the founders created.",
+    "play": "Let widespread open-source Kafka adoption be the intent signal, then sold Confluent Cloud and Platform to the teams already running Kafka in production and feeling its operational pain, a land-into-existing-usage motion rather than cold outbound.",
+    "outcome": "Grew to a public company with a subscription net revenue retention historically around ~120%, monetising on top of one of the most-adopted open-source data projects.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Confluent",
+    "tags": [
+      "intent",
+      "data streaming",
+      "kafka",
+      "open source",
+      "data infrastructure",
+      "land and expand",
+      "net retention",
+      "enterprise"
+    ],
+    "stage": "public",
+    "metrics": {
+      "northStar": "net revenue retention on existing Kafka users",
+      "after": "public company, NRR historically around ~120%",
+      "benchmark": "open-source to cloud: target the operational pain of teams already running your OSS in production"
+    },
+    "timeline": {
+      "gtmStarted": "2014",
+      "duration": "multi-year to IPO"
+    }
+  },
+  {
+    "id": "planetscale-branching-wedge",
+    "company": "PlanetScale",
+    "space": "Serverless MySQL database (built on Vitess)",
+    "motion": "oss-conversion",
+    "challenge": "competitive",
+    "summary": "Serverless MySQL platform with database branching.",
+    "play": "Attacked incumbents with one sharp developer-workflow wedge the legacy databases could not match: database branching (branch your schema like Git, with non-blocking schema changes), turning a painful ops task into a familiar developer flow.",
+    "outcome": "Won a strong developer following and enterprise customers on the branching wedge, differentiating hard from traditional managed-MySQL offerings.",
+    "sourceUrl": "https://planetscale.com/docs/concepts/branching",
+    "tags": [
+      "competitive",
+      "database",
+      "mysql",
+      "developer tools",
+      "branching",
+      "PLG",
+      "wedge",
+      "vitess"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "developer adoption on the branching workflow",
+      "after": "strong developer following + enterprise adoption on one differentiator",
+      "benchmark": "competitive wedge: one 10x developer-workflow improvement beats a longer feature list"
+    },
+    "timeline": {
+      "gtmStarted": "2021",
+      "duration": "multi-year"
+    }
+  },
+  {
+    "id": "netlify-jamstack-category",
+    "company": "Netlify",
+    "space": "Web deployment / frontend cloud",
+    "motion": "content",
+    "challenge": "awareness",
+    "summary": "Deployment platform for modern frontend / static sites.",
+    "play": "Coined and evangelised a category ('Jamstack'): ran the conferences, the community site and the educational content that defined a new way to build for the web, so the category conversation itself pointed back to Netlify as the reference platform.",
+    "outcome": "Grew to millions of developers and became synonymous with the Jamstack movement it named, a category-creation flywheel.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Netlify",
+    "tags": [
+      "awareness",
+      "category creation",
+      "jamstack",
+      "web development",
+      "deployment",
+      "content",
+      "community",
+      "frontend"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "category ownership / developer mindshare",
+      "after": "millions of developers; became synonymous with Jamstack",
+      "benchmark": "category creation: name the movement and own the conference + educational content that defines it"
+    },
+    "timeline": {
+      "gtmStarted": "2015 (term 'Jamstack' ~2016)",
+      "duration": "multi-year"
+    }
+  },
+  {
+    "id": "postman-collaboration-plg",
+    "company": "Postman",
+    "space": "API development and testing platform",
+    "motion": "PLG",
+    "challenge": "activation",
+    "summary": "The default tool for building, testing and documenting APIs.",
+    "play": "Made the first API call effortless for a solo developer, then added collaboration (shared collections, workspaces) so the tool spread from one developer to the whole team, turning individual activation into team adoption.",
+    "outcome": "Grew to more than 30 million developers and 500,000+ organisations, reaching a reported ~$5.6B valuation, on a bottom-up developer motion.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Postman_(software)",
+    "tags": [
+      "activation",
+      "API",
+      "developer tools",
+      "collaboration",
+      "PLG",
+      "bottom-up",
+      "workspaces",
+      "testing"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "individual activation converting to team workspaces",
+      "after": "30M+ developers, 500,000+ organisations, ~$5.6B valuation",
+      "benchmark": "dev tool PLG: nail the solo first-value, then add collaboration so it spreads to the team"
+    },
+    "timeline": {
+      "gtmStarted": "2014",
+      "duration": "multi-year"
+    }
+  },
+  {
+    "id": "github-social-coding-network",
+    "company": "GitHub",
+    "space": "Code hosting / developer collaboration",
+    "motion": "community",
+    "challenge": "community",
+    "summary": "The social network and home for open-source and developer collaboration.",
+    "play": "Turned code hosting into a social network: public profiles, follows, stars and contributions made a developer's GitHub their professional identity, so developers brought GitHub everywhere and network effects compounded adoption.",
+    "outcome": "Grew to more than 100 million developers and became the default home for software, acquired by Microsoft for $7.5B in 2018.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/GitHub",
+    "tags": [
+      "community",
+      "developer tools",
+      "code hosting",
+      "network effects",
+      "open source",
+      "social",
+      "identity",
+      "collaboration"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "developer network growth (identity + contributions)",
+      "before": "a code host",
+      "after": "100M+ developers; $7.5B Microsoft acquisition (2018)",
+      "benchmark": "community/network effects: make your product the user's professional identity so they bring it everywhere"
+    },
+    "timeline": {
+      "gtmStarted": "2008",
+      "duration": "multi-year to network scale"
+    }
+  },
+  {
+    "id": "elastic-open-core-search",
+    "company": "Elastic",
+    "space": "Search and observability (Elasticsearch / ELK stack)",
+    "motion": "oss-conversion",
+    "challenge": "intent",
+    "summary": "Open-source search and analytics (the ELK stack) with a commercial cloud.",
+    "play": "Seeded ubiquitous open-source adoption of the ELK stack across logging, search and analytics use cases, then monetised Elastic Cloud and paid features to the many teams already depending on it in production.",
+    "outcome": "Grew to a public company monetising a hugely-adopted open-source project, with cloud revenue as the fastest-growing segment.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Elasticsearch",
+    "tags": [
+      "intent",
+      "search",
+      "observability",
+      "open source",
+      "open core",
+      "elk stack",
+      "data",
+      "cloud"
+    ],
+    "stage": "public",
+    "metrics": {
+      "northStar": "cloud conversion of existing OSS users",
+      "after": "public company; cloud the fastest-growing segment",
+      "benchmark": "open-core: the huge free install base is the intent list; monetize the managed tier"
+    },
+    "timeline": {
+      "gtmStarted": "2012",
+      "duration": "multi-year to IPO"
+    }
+  },
+  {
+    "id": "replit-education-community",
+    "company": "Replit",
+    "space": "Browser-based coding environment / IDE",
+    "motion": "community",
+    "challenge": "community",
+    "summary": "In-browser IDE that lets anyone code and ship without setup.",
+    "play": "Removed all setup (code runs in the browser) and leaned into education and community: classrooms, templates, bounties and public projects made Replit where people learn to code, seeding a huge young developer base that grew with the product.",
+    "outcome": "Grew to tens of millions of users and, riding the AI-coding wave, reported crossing $100M+ ARR by 2025, converting a community-first base into revenue.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Replit",
+    "tags": [
+      "community",
+      "education",
+      "IDE",
+      "developer tools",
+      "browser",
+      "learning",
+      "AI coding",
+      "templates"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "community/education base converting to paid",
+      "after": "tens of millions of users; reported $100M+ ARR by 2025",
+      "benchmark": "community-first: own where people learn the skill, then grow with them into paid"
+    },
+    "timeline": {
+      "gtmStarted": "2016",
+      "duration": "multi-year; AI inflection 2023-2025"
+    }
+  },
+  {
+    "id": "deel-global-payroll-speed",
+    "company": "Deel",
+    "space": "Global payroll / employer of record (HR fintech)",
+    "motion": "sales-led",
+    "challenge": "competitive",
+    "summary": "Global payroll and compliance for hiring anyone, anywhere.",
+    "play": "Beat incumbents on speed and coverage (support more countries, onboard a contractor in minutes) and rode a self-reinforcing referral loop where each hired contractor and customer pulled in the next, compressing the sales cycle.",
+    "outcome": "Went from $1M to $100M ARR in about 20 months (one of the fastest ever), reaching a reported ~$12B+ valuation and $1B+ ARR.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Deel_(company)",
+    "tags": [
+      "competitive",
+      "payroll",
+      "fintech",
+      "HR",
+      "global",
+      "referral",
+      "sales-led",
+      "hypergrowth"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "ARR speed",
+      "before": "$1M ARR",
+      "after": "$100M ARR in ~20 months; $1B+ ARR, ~$12B+ valuation",
+      "benchmark": "competitive: win on speed + coverage where incumbents are slow, then let referrals compress CAC"
+    },
+    "timeline": {
+      "gtmStarted": "2019",
+      "duration": "~20 months $1M to $100M"
+    }
+  },
+  {
+    "id": "rippling-compound-product",
+    "company": "Rippling",
+    "space": "HR, IT and finance platform (compound SaaS)",
+    "motion": "sales-led",
+    "challenge": "competitive",
+    "summary": "One platform unifying HR, IT and finance on a single employee system of record.",
+    "play": "Ran a 'compound startup' strategy: build many products on one shared employee data layer so each new module (payroll, then IT, then spend) is easier to cross-sell, out-flanking point solutions on breadth and switching cost.",
+    "outcome": "Scaled to a reported ~$16.8B valuation with fast multi-product expansion, using the shared data layer as the cross-sell engine.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rippling",
+    "tags": [
+      "competitive",
+      "HR",
+      "IT",
+      "fintech",
+      "compound",
+      "cross-sell",
+      "sales-led",
+      "platform"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "products per customer (cross-sell)",
+      "after": "~$16.8B valuation on rapid multi-product expansion",
+      "benchmark": "compound SaaS: a shared data layer makes each new module a cheap cross-sell vs point solutions"
+    },
+    "timeline": {
+      "gtmStarted": "2016",
+      "duration": "multi-year"
+    }
+  },
+  {
+    "id": "monday-paid-brand-awareness",
+    "company": "monday.com",
+    "space": "Work operating system / project management",
+    "motion": "content",
+    "challenge": "awareness",
+    "summary": "Flexible work OS for teams of any kind.",
+    "play": "Scaled paid acquisition aggressively and unusually early (heavy performance marketing plus broad brand ads) while instrumenting funnel economics tightly, buying category awareness at scale where rivals relied only on organic.",
+    "outcome": "Grew past $1B in ARR and a multi-billion public valuation, proving a disciplined paid-plus-brand motion can scale a horizontal work tool.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Monday.com",
+    "tags": [
+      "awareness",
+      "project management",
+      "work os",
+      "paid marketing",
+      "brand",
+      "performance marketing",
+      "content",
+      "funnel"
+    ],
+    "stage": "public",
+    "metrics": {
+      "northStar": "efficient paid-driven signups at scale",
+      "after": "$1B+ ARR, multi-billion public valuation",
+      "benchmark": "paid-led awareness only works with tight funnel instrumentation; buy attention you can measure back to payback"
+    },
+    "timeline": {
+      "gtmStarted": "2012",
+      "duration": "multi-year to IPO"
+    }
+  },
+  {
+    "id": "airtable-universe-templates",
+    "company": "Airtable",
+    "space": "No-code database / spreadsheet-database hybrid",
+    "motion": "PLG",
+    "challenge": "activation",
+    "summary": "A friendly database that looks like a spreadsheet, for non-developers.",
+    "play": "Closed the blank-canvas activation gap with templates and a public gallery (Airtable Universe): a new user starts from a working base for their exact use case instead of an empty grid, and each shared base doubles as an acquisition page.",
+    "outcome": "Grew to a reported ~$11B valuation with a large prosumer and team base, riding template-led activation.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Airtable",
+    "tags": [
+      "activation",
+      "no-code",
+      "database",
+      "templates",
+      "PLG",
+      "prosumer",
+      "gallery",
+      "onboarding"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "template-started activation (first working base)",
+      "after": "~$11B valuation, large prosumer/team base",
+      "benchmark": "no-code activation: kill the blank canvas with use-case templates so first value is immediate"
+    },
+    "timeline": {
+      "gtmStarted": "2015",
+      "duration": "multi-year"
+    }
+  },
+  {
+    "id": "miro-freemium-collaboration",
+    "company": "Miro",
+    "space": "Online collaborative whiteboard",
+    "motion": "PLG",
+    "challenge": "activation",
+    "summary": "Infinite collaborative whiteboard for distributed teams.",
+    "play": "Made value obvious in the first session and inherently multiplayer: inviting collaborators to a board is the core action, so activation and viral spread are the same motion, then expanded from one team to the org.",
+    "outcome": "Grew to 90M+ users and broad usage across enterprises, reaching a reported ~$17.5B valuation on a collaboration-led PLG motion.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Miro_(collaboration_platform)",
+    "tags": [
+      "activation",
+      "collaboration",
+      "whiteboard",
+      "PLG",
+      "viral",
+      "remote work",
+      "multiplayer",
+      "expansion"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "collaborators invited per new board (activation = virality)",
+      "after": "90M+ users, ~$17.5B valuation",
+      "benchmark": "collaboration PLG: when inviting others IS the core action, activation and acquisition are one loop"
+    },
+    "timeline": {
+      "gtmStarted": "2011 (as RealtimeBoard)",
+      "duration": "multi-year"
+    }
+  },
+  {
+    "id": "webflow-university-content",
+    "company": "Webflow",
+    "space": "Visual web development / no-code website builder",
+    "motion": "content",
+    "challenge": "search",
+    "summary": "Visual builder that outputs production websites without code.",
+    "play": "Built Webflow University: free, high-quality courses and tutorials that rank for 'how to build X' web-design queries, teaching the skill AND the product at once, so learners arrive at the moment of intent and convert into users.",
+    "outcome": "Grew to millions of designers and a reported ~$4B valuation, with education-led content as a primary acquisition channel.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Webflow",
+    "tags": [
+      "search",
+      "no-code",
+      "web design",
+      "content",
+      "education",
+      "SEO",
+      "tutorials",
+      "university"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "learners from intent-stage 'how to' search converting to users",
+      "after": "millions of designers, ~$4B valuation",
+      "benchmark": "content/search: teach the skill your product enables; the tutorial ranks and converts at the intent moment"
+    },
+    "timeline": {
+      "gtmStarted": "2013",
+      "duration": "multi-year"
+    }
+  },
+  {
+    "id": "grammarly-freemium-in-product",
+    "company": "Grammarly",
+    "space": "AI writing assistant",
+    "motion": "PLG",
+    "challenge": "activation",
+    "summary": "Writing assistant that fixes grammar and tone everywhere you type.",
+    "play": "Delivered value in the exact place work happens (the browser and every text field) so a free user sees a corrected sentence within minutes, then upgraded them to Premium for tone, clarity and advanced suggestions once the habit stuck.",
+    "outcome": "Grew to 30M+ daily active users and a reported ~$13B valuation on a freemium consumer-to-enterprise ladder.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grammarly",
+    "tags": [
+      "activation",
+      "AI writing",
+      "freemium",
+      "PLG",
+      "consumer to enterprise",
+      "productivity",
+      "habit",
+      "browser extension"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "free daily-active habit converting to Premium",
+      "after": "30M+ DAU, ~$13B valuation",
+      "benchmark": "freemium activation: deliver value inside the user's existing workflow so first value takes minutes, not setup"
+    },
+    "timeline": {
+      "gtmStarted": "2015 (consumer freemium launch)",
+      "duration": "multi-year"
+    }
+  },
+  {
+    "id": "klaviyo-shopify-ecosystem",
+    "company": "Klaviyo",
+    "space": "Ecommerce marketing automation (email + SMS)",
+    "motion": "community",
+    "challenge": "intent",
+    "summary": "Data-driven email and SMS marketing built for ecommerce stores.",
+    "play": "Anchored to the Shopify ecosystem: deep integration, an agency partner network and being the recommended marketing tool for stores meant Klaviyo rode the platform's growth and reached merchants at the moment they were ready to scale marketing.",
+    "outcome": "Grew to 100,000+ customers and a public listing, with the Shopify ecosystem partnership as a core acquisition engine.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Klaviyo",
+    "tags": [
+      "intent",
+      "ecommerce",
+      "email marketing",
+      "SMS",
+      "partnership",
+      "ecosystem",
+      "shopify",
+      "agencies"
+    ],
+    "stage": "public",
+    "metrics": {
+      "northStar": "merchant customers acquired via the ecosystem",
+      "after": "100,000+ customers; IPO",
+      "benchmark": "ecosystem intent: embed in the platform your buyer already lives in and win the partner recommendation"
+    },
+    "timeline": {
+      "gtmStarted": "2012",
+      "duration": "multi-year to IPO"
+    }
+  },
+  {
+    "id": "intercom-content-engine",
+    "company": "Intercom",
+    "space": "Customer messaging / support platform",
+    "motion": "content",
+    "challenge": "awareness",
+    "summary": "In-product messaging and support for online businesses.",
+    "play": "Ran a serious content engine ('Inside Intercom' blog, books, podcast) that taught product and startup thinking to the exact audience it sold to, building brand authority and inbound long before the buyer needed the product.",
+    "outcome": "Grew to a category-leading messaging platform used by 25,000+ businesses, with content as a durable brand and inbound engine.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Intercom_(company)",
+    "tags": [
+      "awareness",
+      "content",
+      "customer messaging",
+      "support",
+      "brand",
+      "blog",
+      "podcast",
+      "inbound"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "brand authority + inbound from owned content",
+      "after": "25,000+ businesses; a category-leading brand",
+      "benchmark": "content-led awareness: teach your buyer's craft in your own voice and become their default reference"
+    },
+    "timeline": {
+      "gtmStarted": "2011",
+      "duration": "multi-year compounding"
+    }
+  },
+  {
+    "id": "gusto-accountant-channel",
+    "company": "Gusto",
+    "space": "SMB payroll, benefits and HR",
+    "motion": "community",
+    "challenge": "prioritization",
+    "summary": "Payroll and HR built for small businesses.",
+    "play": "Prioritised accountants and bookkeepers as the wedge buyer instead of chasing SMBs one by one: a dedicated partner program turned each accountant into a channel that brings many small-business clients, concentrating acquisition on the highest-leverage relationship.",
+    "outcome": "Grew to serve 300,000+ businesses and a reported ~$9.5B valuation, with the accountant partner channel a core acquisition lever.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gusto_(company)",
+    "tags": [
+      "prioritization",
+      "payroll",
+      "SMB",
+      "partnerships",
+      "channel",
+      "accountants",
+      "fintech",
+      "HR"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "clients acquired per partner (channel leverage)",
+      "after": "300,000+ businesses, ~$9.5B valuation",
+      "benchmark": "prioritization: find the one relationship (the accountant) that brings many buyers, and concentrate there"
+    },
+    "timeline": {
+      "gtmStarted": "2012",
+      "duration": "multi-year"
+    }
+  },
+  {
+    "id": "servicetitan-vertical-field-sales",
+    "company": "ServiceTitan",
+    "space": "Vertical SaaS for home / trades services (HVAC, plumbing, electrical)",
+    "motion": "sales-led",
+    "challenge": "competitive",
+    "summary": "All-in-one software for home-services contractors.",
+    "play": "Replaced paper and generic tools in a neglected vertical with software built around the contractor's real workflow, sold by reps who spoke the trade, then expanded via referrals and word of mouth within tight regional contractor networks.",
+    "outcome": "Grew to serve thousands of contractors processing tens of billions in transactions and went public, owning a vertical incumbents ignored.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/ServiceTitan",
+    "tags": [
+      "competitive",
+      "vertical SaaS",
+      "home services",
+      "field sales",
+      "trades",
+      "referrals",
+      "sales-led",
+      "workflow"
+    ],
+    "stage": "public",
+    "metrics": {
+      "northStar": "vertical penetration + referral density",
+      "after": "thousands of contractors, tens of billions processed; IPO",
+      "benchmark": "vertical SaaS: win a workflow generic tools ignore, sell with domain fluency, expand on tight referral networks"
+    },
+    "timeline": {
+      "gtmStarted": "2012",
+      "duration": "multi-year to IPO"
+    }
+  },
+  {
+    "id": "veeva-vertical-cloud-life-sciences",
+    "company": "Veeva Systems",
+    "space": "Vertical cloud software for life sciences / pharma",
+    "motion": "sales-led",
+    "challenge": "intent",
+    "summary": "Industry-specific CRM and content cloud for pharma and life sciences.",
+    "play": "Went deliberately narrow: built cloud software only for life sciences (compliance, CRM, content management the industry actually needs), so it beat horizontal giants on fit and landed then expanded across a regulated, high-value buyer.",
+    "outcome": "Became a highly profitable public company (reaching a multi-tens-of-billions valuation) by owning one vertical instead of chasing every industry.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Veeva_Systems",
+    "tags": [
+      "intent",
+      "vertical SaaS",
+      "life sciences",
+      "pharma",
+      "CRM",
+      "compliance",
+      "sales-led",
+      "land and expand"
+    ],
+    "stage": "public",
+    "metrics": {
+      "northStar": "share of wallet within one regulated vertical",
+      "after": "multi-tens-of-billions public valuation, highly profitable",
+      "benchmark": "vertical cloud: narrow focus beats horizontal breadth when the buyer's compliance needs are specific"
+    },
+    "timeline": {
+      "gtmStarted": "2007",
+      "duration": "multi-year to profitable IPO"
+    }
+  },
+  {
+    "id": "facebook-7-friends-activation-metric",
+    "company": "Facebook",
+    "space": "Consumer social network",
+    "motion": "PLG",
+    "challenge": "prioritization",
+    "summary": "The social network that scaled to over a billion users.",
+    "play": "Facebook's growth team worked backward from retained users to find the single early action that predicted long-term retention: a new user reaching 7 friends within 10 days. They made that one metric the company's sole focus and aligned every team on getting new users to it fast, instead of chasing vanity signups.",
+    "outcome": "The '7 friends in 10 days' rule put Facebook on the path to more than a billion users, and the magic-number framework became the template for activation-metric discipline across the industry.",
+    "sourceUrl": "https://agilewarrior.wordpress.com/2016/11/28/how-we-put-facebook-on-the-path-to-1-billion-people-chamath-palihapitiya/",
+    "tags": [
+      "prioritization",
+      "activation",
+      "magic-number",
+      "retention",
+      "north-star-metric",
+      "PLG",
+      "consumer"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "the one leading indicator that predicts retention (7 friends in 10 days)",
+      "after": "flattened the new-user retention curve; guided growth to 1B+ users",
+      "benchmark": "find the single early action most correlated with retention and make the whole org focus on it, not vanity signups"
+    },
+    "timeline": {
+      "duration": "the metric drove growth from ~2008 to 1B users by 2012 (~4 years)"
+    }
+  },
+  {
+    "id": "vanta-yc-beachhead-compliance",
+    "company": "Vanta",
+    "space": "Security and compliance automation (SOC 2)",
+    "motion": "community",
+    "challenge": "prioritization",
+    "summary": "Automated SOC 2 and security compliance for startups.",
+    "play": "Vanta turned the year-long, consultant-led SOC 2 audit into software that connects to a startup's stack and continuously collects the evidence, cutting certification to weeks. It won by beachheading one tight, high-trust community first, becoming the default for roughly three-quarters of Y Combinator companies, then expanding outward from that credibility.",
+    "outcome": "From a YC W18 seed company to the category leader in automated compliance, growing from ~7,000 customers in FY24 to 16,000 by April 2026, valued around $4.15B.",
+    "sourceUrl": "https://sacra.com/c/vanta/",
+    "tags": [
+      "prioritization",
+      "beachhead",
+      "community",
+      "security",
+      "compliance",
+      "early-stage",
+      "SOC2"
+    ],
+    "stage": "seed (YC W18) to growth",
+    "metrics": {
+      "northStar": "share of a tight beachhead segment (YC startups)",
+      "after": "~75% of YC companies on Vanta; 7,000 customers (FY24) to 16,000 (2026)",
+      "benchmark": "early stage: win one tight, high-trust community almost completely before expanding, rather than spreading thin"
+    },
+    "timeline": {
+      "duration": "YC W18 seed to category leader over ~7 years"
+    }
+  },
+  {
+    "id": "faire-risk-removal-wedge",
+    "company": "Faire",
+    "space": "B2B wholesale marketplace for independent retail",
+    "motion": "PLG",
+    "challenge": "activation",
+    "summary": "A wholesale marketplace connecting independent retailers with makers and brands.",
+    "play": "Faire removed the two biggest risks that stop a small shop from trying a new brand: free returns on the opening order (so a new brand costs nothing if it does not sell) and net-60 payment terms (buy inventory now, pay in 60 days, ideally after it has sold through). Faire absorbs the returns and credit risk to unlock the long tail of independent retailers.",
+    "outcome": "Reached more than $1B in annual GMV in under five years, connecting 300,000+ retailers with 40,000 brands; valued at $12.4B at its 2021 Series G.",
+    "sourceUrl": "https://www.benzinga.com/pressreleases/21/11/b24115588/faire-valuation-grows-to-12-4-billion-with-400-million-series-g-funding-round-co-led-by-durable-ca",
+    "tags": [
+      "activation",
+      "marketplace",
+      "wedge",
+      "risk-removal",
+      "vertical-saas",
+      "commerce",
+      "retail"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "annual GMV",
+      "after": "$1B+ annual GMV in under 5 years; 300,000+ retailers, 40,000 brands",
+      "benchmark": "de-risk the buyer's first purchase (free returns, deferred payment) to unlock a hard-to-reach long-tail segment"
+    },
+    "timeline": {
+      "duration": "founded 2017, crossed $1B annual GMV by 2021 (under 5 years)"
+    }
+  },
+  {
+    "id": "procore-unlimited-seats-vertical",
+    "company": "Procore",
+    "space": "Vertical SaaS for construction project management",
+    "motion": "sales-led",
+    "challenge": "intent",
+    "summary": "Construction project-management software for the whole project team.",
+    "play": "Procore does not charge per seat. It lets a customer invite an unlimited number of users at no extra cost and prices instead on the annual dollar volume of construction run on the platform. A general contractor can put every subcontractor, architect, and owner on a project for free, driving whole-project network adoption that expands revenue as more work runs through Procore.",
+    "outcome": "Each customer invited about 170 project participants on average, giving Procore 1.3M+ users by the end of 2019; revenue grew from $112M (2017) to $289M (2019) with dollar-based net retention of 117 to 125 percent.",
+    "sourceUrl": "https://blog.publiccomps.com/procore-s-1-ipo-teardown/",
+    "tags": [
+      "intent",
+      "land-and-expand",
+      "vertical-saas",
+      "construction",
+      "net-retention",
+      "pricing",
+      "network-effect"
+    ],
+    "stage": "growth to public",
+    "metrics": {
+      "northStar": "dollar-based net retention and revenue expansion",
+      "after": "117 to 125 percent net dollar retention while scaling; revenue $112M (2017) to $289M (2019); 1.3M+ users",
+      "benchmark": "above 120 percent net dollar retention by pricing on value (construction volume) with seat-free, whole-project adoption"
+    },
+    "timeline": {
+      "duration": "cumulative platform adoption since 2014; S-1 in 2020, IPO 2021"
+    }
+  },
+  {
+    "id": "digitalocean-community-tutorials-seo",
+    "company": "DigitalOcean",
+    "space": "Developer cloud infrastructure",
+    "motion": "content",
+    "challenge": "search",
+    "summary": "Cloud hosting and infrastructure for developers.",
+    "play": "DigitalOcean built a library of thousands of high-quality, SEO-optimized how-to tutorials (Linux, Kubernetes, databases) written in the exact how-to format developers search for. The tutorials rank for buyer-intent technical queries, pull developers in from Google, and convert that awareness into signups, lowering paid acquisition cost.",
+    "outcome": "The community tutorials draw 5M+ monthly visits across 6,000+ guides, a compounding organic engine that dominates developer how-to search results.",
+    "sourceUrl": "https://www.markepear.dev/blog/developer-content-marketing",
+    "tags": [
+      "search",
+      "seo",
+      "content",
+      "developer-marketing",
+      "tutorials",
+      "organic",
+      "infra"
+    ],
+    "stage": "growth",
+    "metrics": {
+      "northStar": "organic traffic from tutorials converting to signups",
+      "after": "5M+ monthly visits to 6,000+ community tutorials",
+      "benchmark": "content/search: own the how-to queries your buyers already search, in their exact format, and compound it"
+    },
+    "timeline": {
+      "duration": "a multi-year compounding content program"
+    }
+  }
+]
